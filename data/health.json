@@ -3,24 +3,24 @@
   "zero_runs": 0,
   "error_runs": 0,
   "can_be_empty": false,
-  "last_count": 229,
-  "last_ok": "2026-11-28T21:41:32+00:00",
+  "last_count": 233,
+  "last_ok": "2026-11-29T02:58:54+00:00",
   "last_error": null
  },
  "Craigslist sublets": {
   "zero_runs": 0,
-  "error_runs": 1,
+  "error_runs": 0,
   "can_be_empty": true,
-  "last_count": 0,
-  "last_error": "HTTPError: 400 Client Error: Bad Request for url: https://sapi.craigslist.org/web/v8/postings/search/full?batch=1-0-360-0-0&cc=US&lang=en&area_id=1&searchPath=sfc%2Fsub&min_price=3000&max_price=5500&is_furnished=1",
-  "last_ok": "2026-11-28T14:05:23+00:00"
+  "last_count": 28,
+  "last_error": null,
+  "last_ok": "2026-11-29T02:58:54+00:00"
  },
  "Blueground": {
   "zero_runs": 0,
   "error_runs": 0,
   "can_be_empty": false,
   "last_count": 212,
-  "last_ok": "2026-11-28T21:41:32+00:00",
+  "last_ok": "2026-11-29T02:58:54+00:00",
   "last_error": null
  },
  "RentSFNow": {
@@ -28,20 +28,20 @@
   "error_runs": 0,
   "can_be_empty": true,
   "last_count": 31,
-  "last_ok": "2026-11-28T21:41:32+00:00",
+  "last_ok": "2026-11-29T02:58:54+00:00",
   "last_error": null
  },
  "AppFolio landlords": {
   "zero_runs": 0,
   "error_runs": 0,
   "can_be_empty": false,
-  "last_count": 198,
-  "last_ok": "2026-11-28T21:41:32+00:00",
+  "last_count": 200,
+  "last_ok": "2026-11-29T02:58:54+00:00",
   "last_error": null
  },
  "r/SFBayHousing": {
   "zero_runs": 0,
-  "error_runs": 32,
+  "error_runs": 33,
   "can_be_empty": true,
   "last_count": 0,
   "last_ok": "2026-11-17T08:25:34+00:00",
@@ -52,23 +52,23 @@
   "error_runs": 0,
   "can_be_empty": false,
   "last_count": 226,
-  "last_ok": "2026-11-28T21:41:32+00:00",
+  "last_ok": "2026-11-29T02:58:54+00:00",
   "last_error": null
  },
  "Alert emails": {
-  "zero_runs": 69,
+  "zero_runs": 70,
   "error_runs": 0,
   "can_be_empty": true,
   "last_count": 0,
   "last_error": null,
-  "last_ok": "2026-11-28T21:41:32+00:00"
+  "last_ok": "2026-11-29T02:58:54+00:00"
  },
  "Buildium landlords": {
   "zero_runs": 0,
   "error_runs": 0,
   "can_be_empty": true,
   "last_count": 11,
-  "last_ok": "2026-11-28T21:41:32+00:00",
+  "last_ok": "2026-11-29T02:58:54+00:00",
   "last_error": null
  },
  "J. Wavro": {
@@ -76,15 +76,15 @@
   "error_runs": 0,
   "can_be_empty": false,
   "last_count": 19,
-  "last_ok": "2026-11-28T21:41:32+00:00",
+  "last_ok": "2026-11-29T02:58:54+00:00",
   "last_error": null
  },
  "Rentals Inc.": {
   "zero_runs": 0,
   "error_runs": 0,
   "can_be_empty": false,
-  "last_count": 28,
-  "last_ok": "2026-11-28T21:41:32+00:00",
+  "last_count": 29,
+  "last_ok": "2026-11-29T02:58:54+00:00",
   "last_error": null
  },
  "Zillow (via Claude)": {
@@ -92,7 +92,7 @@
   "error_runs": 0,
   "can_be_empty": true,
   "last_count": 83,
-  "last_ok": "2026-11-28T21:41:32+00:00",
+  "last_ok": "2026-11-29T02:58:54+00:00",
   "last_error": null
  }
 }

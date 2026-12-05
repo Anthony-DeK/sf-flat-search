@@ -3,8 +3,8 @@
   "zero_runs": 0,
   "error_runs": 0,
   "can_be_empty": false,
-  "last_count": 278,
-  "last_ok": "2026-12-05T12:34:12+00:00",
+  "last_count": 282,
+  "last_ok": "2026-12-05T21:51:00+00:00",
   "last_error": null
  },
  "Craigslist sublets": {
@@ -13,35 +13,35 @@
   "can_be_empty": true,
   "last_count": 29,
   "last_error": null,
-  "last_ok": "2026-12-05T12:34:12+00:00"
+  "last_ok": "2026-12-05T21:51:00+00:00"
  },
  "Blueground": {
   "zero_runs": 0,
   "error_runs": 0,
   "can_be_empty": false,
-  "last_count": 210,
-  "last_ok": "2026-12-05T12:34:12+00:00",
+  "last_count": 208,
+  "last_ok": "2026-12-05T21:51:00+00:00",
   "last_error": null
  },
  "RentSFNow": {
   "zero_runs": 0,
   "error_runs": 0,
   "can_be_empty": true,
-  "last_count": 32,
-  "last_ok": "2026-12-05T12:34:12+00:00",
+  "last_count": 31,
+  "last_ok": "2026-12-05T21:51:00+00:00",
   "last_error": null
  },
  "AppFolio landlords": {
   "zero_runs": 0,
   "error_runs": 0,
   "can_be_empty": false,
-  "last_count": 205,
-  "last_ok": "2026-12-05T12:34:12+00:00",
+  "last_count": 208,
+  "last_ok": "2026-12-05T21:51:00+00:00",
   "last_error": null
  },
  "r/SFBayHousing": {
   "zero_runs": 0,
-  "error_runs": 45,
+  "error_runs": 46,
   "can_be_empty": true,
   "last_count": 0,
   "last_ok": "2026-11-17T08:25:34+00:00",
@@ -51,24 +51,24 @@
   "zero_runs": 0,
   "error_runs": 0,
   "can_be_empty": false,
-  "last_count": 272,
-  "last_ok": "2026-12-05T12:34:12+00:00",
+  "last_count": 273,
+  "last_ok": "2026-12-05T21:51:00+00:00",
   "last_error": null
  },
  "Alert emails": {
-  "zero_runs": 82,
+  "zero_runs": 83,
   "error_runs": 0,
   "can_be_empty": true,
   "last_count": 0,
   "last_error": null,
-  "last_ok": "2026-12-05T12:34:12+00:00"
+  "last_ok": "2026-12-05T21:51:00+00:00"
  },
  "Buildium landlords": {
   "zero_runs": 0,
   "error_runs": 0,
   "can_be_empty": true,
   "last_count": 8,
-  "last_ok": "2026-12-05T12:34:12+00:00",
+  "last_ok": "2026-12-05T21:51:00+00:00",
   "last_error": null
  },
  "J. Wavro": {
@@ -76,7 +76,7 @@
   "error_runs": 0,
   "can_be_empty": false,
   "last_count": 23,
-  "last_ok": "2026-12-05T12:34:12+00:00",
+  "last_ok": "2026-12-05T21:51:00+00:00",
   "last_error": null
  },
  "Rentals Inc.": {
@@ -84,15 +84,15 @@
   "error_runs": 0,
   "can_be_empty": false,
   "last_count": 34,
-  "last_ok": "2026-12-05T12:34:12+00:00",
+  "last_ok": "2026-12-05T21:51:00+00:00",
   "last_error": null
  },
  "Zillow (via Claude)": {
   "zero_runs": 0,
   "error_runs": 0,
   "can_be_empty": true,
-  "last_count": 89,
-  "last_ok": "2026-12-05T12:34:12+00:00",
+  "last_count": 91,
+  "last_ok": "2026-12-05T21:51:00+00:00",
   "last_error": null
  }
 }

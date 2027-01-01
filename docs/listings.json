@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T20:53:07+00:00",
+ "updated": "2027-01-01T01:51:56+00:00",
  "listings": [
   {
    "id": "blueground:51084",
@@ -32,7 +32,7 @@
     "rooftop"
    ],
    "hood_confident": true,
-   "last_seen": "2026-12-31T20:53:07+00:00",
+   "last_seen": "2027-01-01T01:51:56+00:00",
    "active": true,
    "first_seen": "2026-10-11T16:54:56+00:00",
    "price_history": [
@@ -74,7 +74,7 @@
    "unknown": [],
    "bonus": [],
    "hood_confident": true,
-   "last_seen": "2026-12-31T20:53:07+00:00",
+   "last_seen": "2027-01-01T01:51:56+00:00",
    "active": true,
    "first_seen": "2026-10-11T16:54:56+00:00",
    "price_history": [
@@ -157,7 +157,7 @@
    "unknown": [],
    "bonus": [],
    "hood_confident": true,
-   "last_seen": "2026-12-31T20:53:07+00:00",
+   "last_seen": "2027-01-01T01:51:56+00:00",
    "active": true,
    "first_seen": "2026-10-11T19:10:13+00:00",
    "price_history": [
@@ -204,7 +204,7 @@
     "rooftop"
    ],
    "hood_confident": true,
-   "last_seen": "2026-12-31T20:53:07+00:00",
+   "last_seen": "2027-01-01T01:51:56+00:00",
    "active": true,
    "first_seen": "2026-10-11T19:10:13+00:00",
    "price_history": [
@@ -256,7 +256,7 @@
     "rooftop"
    ],
    "hood_confident": true,
-   "last_seen": "2026-12-31T20:53:07+00:00",
+   "last_seen": "2027-01-01T01:51:56+00:00",
    "active": true,
    "first_seen": "2026-10-11T19:10:13+00:00",
    "price_history": [
@@ -306,7 +306,7 @@
     "rooftop"
    ],
    "hood_confident": true,
-   "last_seen": "2026-12-31T20:53:07+00:00",
+   "last_seen": "2027-01-01T01:51:56+00:00",
    "active": true,
    "first_seen": "2026-10-11T19:10:13+00:00",
    "price_history": [
@@ -358,7 +358,7 @@
     "rooftop"
    ],
    "hood_confident": true,
-   "last_seen": "2026-12-31T20:53:07+00:00",
+   "last_seen": "2027-01-01T01:51:56+00:00",
    "active": true,
    "first_seen": "2026-10-11T19:10:13+00:00",
    "price_history": [
@@ -378,7 +378,7 @@
    "source": "Zumper · Vivmark Residential",
    "url": "https://www.zumper.com/apartment-buildings/p18111/avalon-at-mission-bay-south-beach-san-francisco-ca",
    "title": "2TH1M",
-   "price": 4331,
+   "price": 4525,
    "beds": 1,
    "baths": 1,
    "sqft": null,
@@ -404,7 +404,7 @@
     "gym"
    ],
    "hood_confident": true,
-   "last_seen": "2026-12-31T20:53:07+00:00",
+   "last_seen": "2027-01-01T01:51:56+00:00",
    "active": true,
    "first_seen": "2026-10-11T19:10:13+00:00",
    "price_history": [
@@ -651,6 +651,10 @@
     [
      "2026-12-31T20:53:07+00:00",
      4331
+    ],
+    [
+     "2027-01-01T01:51:56+00:00",
+     4525
     ]
    ],
    "deal": false,
@@ -685,7 +689,7 @@
     "parking"
    ],
    "hood_confident": true,
-   "last_seen": "2026-12-31T20:53:07+00:00",
+   "last_seen": "2027-01-01T01:51:56+00:00",
    "active": true,
    "first_seen": "2026-10-13T16:44:33+00:00",
    "price_history": [
@@ -741,7 +745,7 @@
     "parking"
    ],
    "hood_confident": true,
-   "last_seen": "2026-12-31T20:53:07+00:00",
+   "last_seen": "2027-01-01T01:51:56+00:00",
    "active": true,
    "first_seen": "2026-10-13T16:44:33+00:00",
    "price_history": [
@@ -805,7 +809,7 @@
     "parking"
    ],
    "hood_confident": true,
-   "last_seen": "2026-12-31T20:53:07+00:00",
+   "last_seen": "2027-01-01T01:51:56+00:00",
    "active": true,
    "first_seen": "2026-10-13T16:44:33+00:00",
    "price_history": [
@@ -858,7 +862,7 @@
     "parking"
    ],
    "hood_confident": true,
-   "last_seen": "2026-12-31T20:53:07+00:00",
+   "last_seen": "2027-01-01T01:51:56+00:00",
    "active": true,
    "first_seen": "2026-10-13T16:44:33+00:00",
    "price_history": [
@@ -927,7 +931,7 @@
    "source": "Zumper · Equity Residential",
    "url": "https://www.zumper.com/apartment-buildings/p13017/soma-square-soma-san-francisco-ca",
    "title": "1 Bedroom A",
-   "price": 4143,
+   "price": 4133,
    "beds": 1,
    "baths": 1,
    "sqft": null,
@@ -936,7 +940,7 @@
    "lat": 37.783483,
    "lon": -122.397418,
    "photo": "",
-   "available": "2026-12-29",
+   "available": "2026-12-31",
    "furnished": false,
    "in_unit_wd": true,
    "lease": "",
@@ -963,7 +967,7 @@
     "terrace"
    ],
    "hood_confident": true,
-   "last_seen": "2026-12-31T20:53:07+00:00",
+   "last_seen": "2027-01-01T01:51:56+00:00",
    "active": true,
    "first_seen": "2026-10-13T16:44:33+00:00",
    "price_history": [
@@ -1010,6 +1014,10 @@
     [
      "2026-12-27T02:27:52+00:00",
      4143
+    ],
+    [
+     "2027-01-01T01:51:56+00:00",
+     4133
     ]
    ],
    "deal": false,
@@ -1042,7 +1050,7 @@
    "unknown": [],
    "bonus": [],
    "hood_confident": true,
-   "last_seen": "2026-12-31T20:53:07+00:00",
+   "last_seen": "2027-01-01T01:51:56+00:00",
    "active": true,
    "first_seen": "2026-10-13T16:44:33+00:00",
    "price_history": [
@@ -1285,7 +1293,7 @@
     "parking"
    ],
    "hood_confident": true,
-   "last_seen": "2026-12-31T20:53:07+00:00",
+   "last_seen": "2027-01-01T01:51:56+00:00",
    "active": true,
    "first_seen": "2026-10-13T16:44:33+00:00",
    "price_history": [
@@ -1520,7 +1528,7 @@
    "unknown": [],
    "bonus": [],
    "hood_confident": true,
-   "last_seen": "2026-12-31T20:53:07+00:00",
+   "last_seen": "2027-01-01T01:51:56+00:00",
    "active": true,
    "first_seen": "2026-10-13T16:44:33+00:00",
    "price_history": [
@@ -1576,7 +1584,7 @@
    "unknown": [],
    "bonus": [],
    "hood_confident": true,
-   "last_seen": "2026-12-31T20:53:07+00:00",
+   "last_seen": "2027-01-01T01:51:56+00:00",
    "active": true,
    "first_seen": "2026-10-13T16:44:33+00:00",
    "price_history": [
@@ -1630,7 +1638,7 @@
    "unknown": [],
    "bonus": [],
    "hood_confident": true,
-   "last_seen": "2026-12-31T20:53:07+00:00",
+   "last_seen": "2027-01-01T01:51:56+00:00",
    "active": true,
    "first_seen": "2026-10-13T16:44:33+00:00",
    "price_history": [
@@ -1656,7 +1664,9 @@
     "https://sfbay.craigslist.org/sfc/apa/d/san-francisco-540-leavenworth-st-508/8020581393.html",
     "https://sfbay.craigslist.org/sfc/apa/d/san-francisco-540-leavenworth-st-508/8022496476.html",
     "https://sfbay.craigslist.org/sfc/apa/d/san-francisco-540-leavenworth-st-508/8022968973.html",
-    "https://sfbay.craigslist.org/sfc/apa/d/san-francisco-540-leavenworth-st-508/8023460025.html"
+    "https://sfbay.craigslist.org/sfc/apa/d/san-francisco-540-leavenworth-st-508/8023460025.html",
+    "https://sfbay.craigslist.org/sfc/apa/d/san-francisco-540-leavenworth-st-508/8023976364.html",
+    "https://sfbay.craigslist.org/sfc/apa/d/san-francisco-540-leavenworth-st-508/8023973838.html"
    ],
    "deal": false,
    "snippet": "\nFeatures: Dishwasher | In-Unit Laundry | Onsite Laundry | Outdoor Space | Walk-in Closet"
@@ -1694,7 +1704,7 @@
     "parking"
    ],
    "hood_confident": true,
-   "last_seen": "2026-12-31T20:53:07+00:00",
+   "last_seen": "2027-01-01T01:51:56+00:00",
    "active": true,
    "first_seen": "2026-10-13T16:44:33+00:00",
    "price_history": [
@@ -2086,7 +2096,7 @@
     "gym"
    ],
    "hood_confident": true,
-   "last_seen": "2026-12-31T20:53:07+00:00",
+   "last_seen": "2027-01-01T01:51:56+00:00",
    "active": true,
    "first_seen": "2026-10-13T16:44:33+00:00",
    "price_history": [
@@ -2218,7 +2228,7 @@
     "parking"
    ],
    "hood_confident": true,
-   "last_seen": "2026-12-31T20:53:07+00:00",
+   "last_seen": "2027-01-01T01:51:56+00:00",
    "active": true,
    "first_seen": "2026-10-17T17:03:19+00:00",
    "price_history": [
@@ -2616,7 +2626,7 @@
    "unknown": [],
    "bonus": [],
    "hood_confident": true,
-   "last_seen": "2026-12-31T20:53:07+00:00",
+   "last_seen": "2027-01-01T01:51:56+00:00",
    "active": true,
    "first_seen": "2026-10-20T12:56:30+00:00",
    "price_history": [
@@ -2761,7 +2771,7 @@
     "parking"
    ],
    "hood_confident": true,
-   "last_seen": "2026-12-31T20:53:07+00:00",
+   "last_seen": "2027-01-01T01:51:56+00:00",
    "active": true,
    "first_seen": "2026-10-23T21:37:06+00:00",
    "price_history": [
@@ -2821,7 +2831,7 @@
    ],
    "bonus": [],
    "hood_confident": false,
-   "last_seen": "2026-12-31T20:53:07+00:00",
+   "last_seen": "2027-01-01T01:51:56+00:00",
    "active": true,
    "first_seen": "2026-10-24T00:00:12+00:00",
    "price_history": [],
@@ -2864,7 +2874,7 @@
    ],
    "bonus": [],
    "hood_confident": false,
-   "last_seen": "2026-12-31T20:53:07+00:00",
+   "last_seen": "2027-01-01T01:51:56+00:00",
    "active": true,
    "first_seen": "2026-10-24T00:00:12+00:00",
    "price_history": [],
@@ -2898,7 +2908,7 @@
    "unknown": [],
    "bonus": [],
    "hood_confident": true,
-   "last_seen": "2026-12-31T20:53:07+00:00",
+   "last_seen": "2027-01-01T01:51:56+00:00",
    "active": true,
    "first_seen": "2026-10-24T00:00:12+00:00",
    "price_history": [
@@ -2947,7 +2957,7 @@
     "views"
    ],
    "hood_confident": true,
-   "last_seen": "2026-12-31T20:53:07+00:00",
+   "last_seen": "2027-01-01T01:51:56+00:00",
    "active": true,
    "first_seen": "2026-10-24T00:00:12+00:00",
    "price_history": [
@@ -3168,7 +3178,7 @@
     "views"
    ],
    "hood_confident": true,
-   "last_seen": "2026-12-31T20:53:07+00:00",
+   "last_seen": "2027-01-01T01:51:56+00:00",
    "active": true,
    "first_seen": "2026-10-24T00:00:12+00:00",
    "price_history": [
@@ -3222,7 +3232,7 @@
    "unknown": [],
    "bonus": [],
    "hood_confident": true,
-   "last_seen": "2026-12-31T20:53:07+00:00",
+   "last_seen": "2027-01-01T01:51:56+00:00",
    "active": true,
    "first_seen": "2026-10-24T04:26:40+00:00",
    "price_history": [
@@ -3257,7 +3267,8 @@
     "https://sfbay.craigslist.org/sfc/apa/d/san-francisco-2600-van-ness-ave-306/8020576041.html",
     "https://sfbay.craigslist.org/sfc/apa/d/san-francisco-2600-van-ness-ave-306/8022489927.html",
     "https://sfbay.craigslist.org/sfc/apa/d/san-francisco-2600-van-ness-ave-306/8022966171.html",
-    "https://sfbay.craigslist.org/sfc/apa/d/san-francisco-2600-van-ness-ave-306/8023457991.html"
+    "https://sfbay.craigslist.org/sfc/apa/d/san-francisco-2600-van-ness-ave-306/8023457991.html",
+    "https://sfbay.craigslist.org/sfc/apa/d/san-francisco-2600-van-ness-ave-306/8023968999.html"
    ],
    "deal": false,
    "snippet": "\nFeatures: Dishwasher | In-Unit Laundry | Onsite Laundry | Walk-in Closet"
@@ -3342,7 +3353,7 @@
     "terrace"
    ],
    "hood_confident": true,
-   "last_seen": "2026-12-31T20:53:07+00:00",
+   "last_seen": "2027-01-01T01:51:56+00:00",
    "active": true,
    "first_seen": "2026-10-25T10:05:27+00:00",
    "price_history": [
@@ -3399,7 +3410,7 @@
     "parking"
    ],
    "hood_confident": true,
-   "last_seen": "2026-12-31T20:53:07+00:00",
+   "last_seen": "2027-01-01T01:51:56+00:00",
    "active": true,
    "first_seen": "2026-10-26T23:47:11+00:00",
    "price_history": [
@@ -3445,7 +3456,7 @@
    "unknown": [],
    "bonus": [],
    "hood_confident": true,
-   "last_seen": "2026-12-31T20:53:07+00:00",
+   "last_seen": "2027-01-01T01:51:56+00:00",
    "active": true,
    "first_seen": "2026-10-27T19:23:22+00:00",
    "price_history": [
@@ -3530,7 +3541,7 @@
    "unknown": [],
    "bonus": [],
    "hood_confident": true,
-   "last_seen": "2026-12-31T20:53:07+00:00",
+   "last_seen": "2027-01-01T01:51:56+00:00",
    "active": true,
    "first_seen": "2026-10-30T09:53:50+00:00",
    "price_history": [
@@ -3591,7 +3602,7 @@
     "gym"
    ],
    "hood_confident": true,
-   "last_seen": "2026-12-31T20:53:07+00:00",
+   "last_seen": "2027-01-01T01:51:56+00:00",
    "active": true,
    "first_seen": "2026-11-04T15:43:23+00:00",
    "price_history": [
@@ -3661,7 +3672,7 @@
    ],
    "bonus": [],
    "hood_confident": true,
-   "last_seen": "2026-12-31T20:53:07+00:00",
+   "last_seen": "2027-01-01T01:51:56+00:00",
    "active": true,
    "first_seen": "2026-11-05T02:17:29+00:00",
    "price_history": [],
@@ -3702,7 +3713,7 @@
    ],
    "bonus": [],
    "hood_confident": true,
-   "last_seen": "2026-12-31T20:53:07+00:00",
+   "last_seen": "2027-01-01T01:51:56+00:00",
    "active": true,
    "first_seen": "2026-11-05T02:17:29+00:00",
    "price_history": [],
@@ -3743,7 +3754,7 @@
    ],
    "bonus": [],
    "hood_confident": true,
-   "last_seen": "2026-12-31T20:53:07+00:00",
+   "last_seen": "2027-01-01T01:51:56+00:00",
    "active": true,
    "first_seen": "2026-11-05T02:17:29+00:00",
    "price_history": [],
@@ -3784,7 +3795,7 @@
    ],
    "bonus": [],
    "hood_confident": true,
-   "last_seen": "2026-12-31T20:53:07+00:00",
+   "last_seen": "2027-01-01T01:51:56+00:00",
    "active": true,
    "first_seen": "2026-11-05T02:17:29+00:00",
    "price_history": [],
@@ -3825,7 +3836,7 @@
    ],
    "bonus": [],
    "hood_confident": true,
-   "last_seen": "2026-12-31T20:53:07+00:00",
+   "last_seen": "2027-01-01T01:51:56+00:00",
    "active": true,
    "first_seen": "2026-11-05T02:17:29+00:00",
    "price_history": [],
@@ -3866,7 +3877,7 @@
    ],
    "bonus": [],
    "hood_confident": true,
-   "last_seen": "2026-12-31T20:53:07+00:00",
+   "last_seen": "2027-01-01T01:51:56+00:00",
    "active": true,
    "first_seen": "2026-11-05T02:17:29+00:00",
    "price_history": [],
@@ -3907,7 +3918,7 @@
    ],
    "bonus": [],
    "hood_confident": true,
-   "last_seen": "2026-12-31T20:53:07+00:00",
+   "last_seen": "2027-01-01T01:51:56+00:00",
    "active": true,
    "first_seen": "2026-11-05T02:17:29+00:00",
    "price_history": [],
@@ -3945,7 +3956,7 @@
    ],
    "bonus": [],
    "hood_confident": true,
-   "last_seen": "2026-12-31T20:53:07+00:00",
+   "last_seen": "2027-01-01T01:51:56+00:00",
    "active": true,
    "first_seen": "2026-11-05T02:17:29+00:00",
    "price_history": [
@@ -4063,7 +4074,7 @@
     "views"
    ],
    "hood_confident": true,
-   "last_seen": "2026-12-31T20:53:07+00:00",
+   "last_seen": "2027-01-01T01:51:56+00:00",
    "active": true,
    "first_seen": "2026-11-06T20:24:27+00:00",
    "price_history": [
@@ -4186,7 +4197,7 @@
     "views"
    ],
    "hood_confident": true,
-   "last_seen": "2026-12-31T20:53:07+00:00",
+   "last_seen": "2027-01-01T01:51:56+00:00",
    "active": true,
    "first_seen": "2026-11-06T20:24:27+00:00",
    "price_history": [
@@ -4290,7 +4301,7 @@
     "parking"
    ],
    "hood_confident": true,
-   "last_seen": "2026-12-31T20:53:07+00:00",
+   "last_seen": "2027-01-01T01:51:56+00:00",
    "active": true,
    "first_seen": "2026-11-06T20:24:27+00:00",
    "price_history": [
@@ -4333,7 +4344,7 @@
     "parking"
    ],
    "hood_confident": true,
-   "last_seen": "2026-12-31T20:53:07+00:00",
+   "last_seen": "2027-01-01T01:51:56+00:00",
    "active": true,
    "first_seen": "2026-11-06T20:24:27+00:00",
    "price_history": [
@@ -4394,7 +4405,7 @@
     "rooftop"
    ],
    "hood_confident": true,
-   "last_seen": "2026-12-31T20:53:07+00:00",
+   "last_seen": "2027-01-01T01:51:56+00:00",
    "active": true,
    "first_seen": "2026-11-06T20:24:27+00:00",
    "price_history": [
@@ -4483,7 +4494,7 @@
    "unknown": [],
    "bonus": [],
    "hood_confident": true,
-   "last_seen": "2026-12-31T20:53:07+00:00",
+   "last_seen": "2027-01-01T01:51:56+00:00",
    "active": true,
    "first_seen": "2026-11-06T20:24:27+00:00",
    "price_history": [
@@ -4780,7 +4791,7 @@
    "unknown": [],
    "bonus": [],
    "hood_confident": true,
-   "last_seen": "2026-12-31T20:53:07+00:00",
+   "last_seen": "2027-01-01T01:51:56+00:00",
    "active": true,
    "first_seen": "2026-11-06T20:24:27+00:00",
    "price_history": [
@@ -5025,7 +5036,7 @@
    "unknown": [],
    "bonus": [],
    "hood_confident": true,
-   "last_seen": "2026-12-31T20:53:07+00:00",
+   "last_seen": "2027-01-01T01:51:56+00:00",
    "active": true,
    "first_seen": "2026-11-06T20:24:27+00:00",
    "price_history": [
@@ -5290,7 +5301,7 @@
    "unknown": [],
    "bonus": [],
    "hood_confident": true,
-   "last_seen": "2026-12-31T20:53:07+00:00",
+   "last_seen": "2027-01-01T01:51:56+00:00",
    "active": true,
    "first_seen": "2026-11-06T20:24:27+00:00",
    "price_history": [
@@ -5476,7 +5487,7 @@
      3495
     ]
    ],
-   "deal": false,
+   "deal": true,
    "snippet": ""
   },
   {
@@ -5627,7 +5638,7 @@
    "unknown": [],
    "bonus": [],
    "hood_confident": true,
-   "last_seen": "2026-12-31T20:53:07+00:00",
+   "last_seen": "2027-01-01T01:51:56+00:00",
    "active": true,
    "first_seen": "2026-11-06T20:24:27+00:00",
    "price_history": [
@@ -7033,7 +7044,7 @@
    "unknown": [],
    "bonus": [],
    "hood_confident": true,
-   "last_seen": "2026-12-31T20:53:07+00:00",
+   "last_seen": "2027-01-01T01:51:56+00:00",
    "active": true,
    "first_seen": "2026-11-06T20:24:27+00:00",
    "price_history": [
@@ -7155,7 +7166,7 @@
    "unknown": [],
    "bonus": [],
    "hood_confident": true,
-   "last_seen": "2026-12-31T20:53:07+00:00",
+   "last_seen": "2027-01-01T01:51:56+00:00",
    "active": true,
    "first_seen": "2026-11-06T20:24:27+00:00",
    "price_history": [
@@ -7218,7 +7229,7 @@
    ],
    "bonus": [],
    "hood_confident": true,
-   "last_seen": "2026-12-31T20:53:07+00:00",
+   "last_seen": "2027-01-01T01:51:56+00:00",
    "active": true,
    "first_seen": "2026-11-07T06:31:42+00:00",
    "price_history": [
@@ -7281,7 +7292,7 @@
     "parking"
    ],
    "hood_confident": true,
-   "last_seen": "2026-12-31T20:53:07+00:00",
+   "last_seen": "2027-01-01T01:51:56+00:00",
    "active": true,
    "first_seen": "2026-11-07T13:29:10+00:00",
    "price_history": [
@@ -7306,7 +7317,8 @@
     "https://sfbay.craigslist.org/sfc/apa/d/san-francisco-1472-filbert-st-owner-lp/8020570782.html",
     "https://sfbay.craigslist.org/sfc/apa/d/san-francisco-1472-filbert-st-owner-lp/8022483825.html",
     "https://sfbay.craigslist.org/sfc/apa/d/san-francisco-1472-filbert-st-owner-lp/8022961914.html",
-    "https://sfbay.craigslist.org/sfc/apa/d/san-francisco-1472-filbert-st-owner-lp/8023450752.html"
+    "https://sfbay.craigslist.org/sfc/apa/d/san-francisco-1472-filbert-st-owner-lp/8023450752.html",
+    "https://sfbay.craigslist.org/sfc/apa/d/san-francisco-1472-filbert-st-owner-lp/8023957233.html"
    ],
    "deal": false,
    "snippet": "\nFeatures: Dishwasher | In-Unit Laundry | Onsite Laundry | Walk-in Closet"
@@ -8463,7 +8475,7 @@
    "unknown": [],
    "bonus": [],
    "hood_confident": true,
-   "last_seen": "2026-12-31T20:53:07+00:00",
+   "last_seen": "2027-01-01T01:51:56+00:00",
    "active": true,
    "first_seen": "2026-11-11T01:12:25+00:00",
    "price_history": [
@@ -8553,7 +8565,7 @@
    ],
    "bonus": [],
    "hood_confident": true,
-   "last_seen": "2026-12-31T20:53:07+00:00",
+   "last_seen": "2027-01-01T01:51:56+00:00",
    "active": true,
    "first_seen": "2026-11-11T08:19:45+00:00",
    "price_history": [
@@ -8600,7 +8612,7 @@
     "deck"
    ],
    "hood_confident": true,
-   "last_seen": "2026-12-31T20:53:07+00:00",
+   "last_seen": "2027-01-01T01:51:56+00:00",
    "active": true,
    "first_seen": "2026-11-11T21:17:45+00:00",
    "price_history": [
@@ -8955,7 +8967,7 @@
    "unknown": [],
    "bonus": [],
    "hood_confident": true,
-   "last_seen": "2026-12-31T20:53:07+00:00",
+   "last_seen": "2027-01-01T01:51:56+00:00",
    "active": true,
    "first_seen": "2026-11-12T10:12:54+00:00",
    "price_history": [
@@ -9086,7 +9098,7 @@
    ],
    "bonus": [],
    "hood_confident": true,
-   "last_seen": "2026-12-31T20:53:07+00:00",
+   "last_seen": "2027-01-01T01:51:56+00:00",
    "active": true,
    "first_seen": "2026-11-12T21:25:40+00:00",
    "price_history": [
@@ -9168,7 +9180,7 @@
    "unknown": [],
    "bonus": [],
    "hood_confident": true,
-   "last_seen": "2026-12-31T20:53:07+00:00",
+   "last_seen": "2027-01-01T01:51:56+00:00",
    "active": true,
    "first_seen": "2026-11-12T21:25:40+00:00",
    "price_history": [
@@ -9420,7 +9432,7 @@
    "unknown": [],
    "bonus": [],
    "hood_confident": true,
-   "last_seen": "2026-12-31T20:53:07+00:00",
+   "last_seen": "2027-01-01T01:51:56+00:00",
    "active": true,
    "first_seen": "2026-11-13T09:26:52+00:00",
    "price_history": [
@@ -9961,7 +9973,7 @@
    "unknown": [],
    "bonus": [],
    "hood_confident": true,
-   "last_seen": "2026-12-31T20:53:07+00:00",
+   "last_seen": "2027-01-01T01:51:56+00:00",
    "active": true,
    "first_seen": "2026-11-14T19:03:53+00:00",
    "price_history": [
@@ -10328,7 +10340,7 @@
     "terrace"
    ],
    "hood_confident": true,
-   "last_seen": "2026-12-31T20:53:07+00:00",
+   "last_seen": "2027-01-01T01:51:56+00:00",
    "active": true,
    "first_seen": "2026-11-15T23:55:56+00:00",
    "price_history": [
@@ -10488,7 +10500,7 @@
    ],
    "bonus": [],
    "hood_confident": true,
-   "last_seen": "2026-12-31T20:53:07+00:00",
+   "last_seen": "2027-01-01T01:51:56+00:00",
    "active": true,
    "first_seen": "2026-11-17T00:26:56+00:00",
    "price_history": [
@@ -10531,7 +10543,7 @@
    ],
    "bonus": [],
    "hood_confident": true,
-   "last_seen": "2026-12-31T20:53:07+00:00",
+   "last_seen": "2027-01-01T01:51:56+00:00",
    "active": true,
    "first_seen": "2026-11-17T00:26:56+00:00",
    "price_history": [
@@ -10571,7 +10583,7 @@
    "bonus": [],
    "hood_confident": true,
    "last_seen": "2026-12-28T23:45:34+00:00",
-   "active": true,
+   "active": false,
    "first_seen": "2026-11-17T08:25:34+00:00",
    "price_history": [
     [
@@ -10847,7 +10859,7 @@
    "unknown": [],
    "bonus": [],
    "hood_confident": true,
-   "last_seen": "2026-12-31T20:53:07+00:00",
+   "last_seen": "2027-01-01T01:51:56+00:00",
    "active": true,
    "first_seen": "2026-11-17T22:12:43+00:00",
    "price_history": [
@@ -10892,8 +10904,8 @@
     "views"
    ],
    "hood_confident": true,
-   "last_seen": "2026-12-27T22:49:59+00:00",
-   "active": false,
+   "last_seen": "2027-01-01T01:51:56+00:00",
+   "active": true,
    "first_seen": "2026-11-18T21:50:38+00:00",
    "price_history": [
     [
@@ -10970,7 +10982,7 @@
    "unknown": [],
    "bonus": [],
    "hood_confident": true,
-   "last_seen": "2026-12-31T20:53:07+00:00",
+   "last_seen": "2027-01-01T01:51:56+00:00",
    "active": true,
    "first_seen": "2026-11-18T21:50:38+00:00",
    "price_history": [
@@ -11488,7 +11500,7 @@
    ],
    "bonus": [],
    "hood_confident": false,
-   "last_seen": "2026-12-31T20:53:07+00:00",
+   "last_seen": "2027-01-01T01:51:56+00:00",
    "active": true,
    "first_seen": "2026-11-20T21:45:55+00:00",
    "price_history": [
@@ -11660,7 +11672,7 @@
    ],
    "bonus": [],
    "hood_confident": false,
-   "last_seen": "2026-12-31T20:53:07+00:00",
+   "last_seen": "2027-01-01T01:51:56+00:00",
    "active": true,
    "first_seen": "2026-11-20T21:45:55+00:00",
    "price_history": [
@@ -11825,7 +11837,7 @@
     "views"
    ],
    "hood_confident": true,
-   "last_seen": "2026-12-31T20:53:07+00:00",
+   "last_seen": "2027-01-01T01:51:56+00:00",
    "active": true,
    "first_seen": "2026-11-21T03:08:07+00:00",
    "price_history": [
@@ -11866,7 +11878,7 @@
     "views"
    ],
    "hood_confident": true,
-   "last_seen": "2026-12-31T20:53:07+00:00",
+   "last_seen": "2027-01-01T01:51:56+00:00",
    "active": true,
    "first_seen": "2026-11-21T03:08:07+00:00",
    "price_history": [
@@ -12039,7 +12051,7 @@
    "unknown": [],
    "bonus": [],
    "hood_confident": true,
-   "last_seen": "2026-12-31T20:53:07+00:00",
+   "last_seen": "2027-01-01T01:51:56+00:00",
    "active": true,
    "first_seen": "2026-11-21T20:28:28+00:00",
    "price_history": [
@@ -12437,7 +12449,7 @@
    ],
    "bonus": [],
    "hood_confident": true,
-   "last_seen": "2026-12-31T20:53:07+00:00",
+   "last_seen": "2027-01-01T01:51:56+00:00",
    "active": true,
    "first_seen": "2026-11-23T01:34:10+00:00",
    "price_history": [
@@ -12558,7 +12570,7 @@
    "unknown": [],
    "bonus": [],
    "hood_confident": true,
-   "last_seen": "2026-12-31T20:53:07+00:00",
+   "last_seen": "2027-01-01T01:51:56+00:00",
    "active": true,
    "first_seen": "2026-11-24T23:26:49+00:00",
    "price_history": [
@@ -12672,7 +12684,7 @@
    ],
    "bonus": [],
    "hood_confident": false,
-   "last_seen": "2026-12-31T20:53:07+00:00",
+   "last_seen": "2027-01-01T01:51:56+00:00",
    "active": true,
    "first_seen": "2026-11-26T00:58:32+00:00",
    "price_history": [
@@ -12723,7 +12735,7 @@
    ],
    "bonus": [],
    "hood_confident": true,
-   "last_seen": "2026-12-31T20:53:07+00:00",
+   "last_seen": "2027-01-01T01:51:56+00:00",
    "active": true,
    "first_seen": "2026-11-26T09:23:56+00:00",
    "price_history": [
@@ -12766,7 +12778,7 @@
    "unknown": [],
    "bonus": [],
    "hood_confident": true,
-   "last_seen": "2026-12-31T20:53:07+00:00",
+   "last_seen": "2027-01-01T01:51:56+00:00",
    "active": true,
    "first_seen": "2026-11-26T22:55:42+00:00",
    "price_history": [
@@ -13051,7 +13063,7 @@
    "unknown": [],
    "bonus": [],
    "hood_confident": true,
-   "last_seen": "2026-12-31T20:53:07+00:00",
+   "last_seen": "2027-01-01T01:51:56+00:00",
    "active": true,
    "first_seen": "2026-11-26T22:55:42+00:00",
    "price_history": [
@@ -13098,7 +13110,7 @@
    "unknown": [],
    "bonus": [],
    "hood_confident": true,
-   "last_seen": "2026-12-31T20:53:07+00:00",
+   "last_seen": "2027-01-01T01:51:56+00:00",
    "active": true,
    "first_seen": "2026-11-26T22:55:42+00:00",
    "price_history": [
@@ -13145,7 +13157,7 @@
    "unknown": [],
    "bonus": [],
    "hood_confident": true,
-   "last_seen": "2026-12-31T20:53:07+00:00",
+   "last_seen": "2027-01-01T01:51:56+00:00",
    "active": true,
    "first_seen": "2026-11-26T22:55:42+00:00",
    "price_history": [
@@ -13709,7 +13721,7 @@
    ],
    "bonus": [],
    "hood_confident": true,
-   "last_seen": "2026-12-31T20:53:07+00:00",
+   "last_seen": "2027-01-01T01:51:56+00:00",
    "active": true,
    "first_seen": "2026-11-29T11:47:37+00:00",
    "price_history": [
@@ -13763,7 +13775,7 @@
    "unknown": [],
    "bonus": [],
    "hood_confident": true,
-   "last_seen": "2026-12-31T20:53:07+00:00",
+   "last_seen": "2027-01-01T01:51:56+00:00",
    "active": true,
    "first_seen": "2026-11-29T11:47:37+00:00",
    "price_history": [
@@ -13854,7 +13866,7 @@
      3591
     ]
    ],
-   "deal": true,
+   "deal": false,
    "snippet": ""
   },
   {
@@ -14099,7 +14111,7 @@
    ],
    "bonus": [],
    "hood_confident": true,
-   "last_seen": "2026-12-31T20:53:07+00:00",
+   "last_seen": "2027-01-01T01:51:56+00:00",
    "active": true,
    "first_seen": "2026-11-30T03:20:11+00:00",
    "price_history": [
@@ -14142,7 +14154,7 @@
    "unknown": [],
    "bonus": [],
    "hood_confident": true,
-   "last_seen": "2026-12-31T20:53:07+00:00",
+   "last_seen": "2027-01-01T01:51:56+00:00",
    "active": true,
    "first_seen": "2026-12-01T04:59:08+00:00",
    "price_history": [
@@ -14246,7 +14258,7 @@
    "baths": null,
    "sqft": 729,
    "address": "1035 Sutter #17, San Francisco, CA 94109",
-   "hood_text": "San Francisco",
+   "hood_text": "russian hill",
    "lat": 37.7881,
    "lon": -122.4177,
    "photo": "https://images.craigslist.org/00000_hCUm1lMZfHs_0x20m3_600x450.jpg",
@@ -14263,7 +14275,7 @@
    "unknown": [],
    "bonus": [],
    "hood_confident": true,
-   "last_seen": "2026-12-31T20:53:07+00:00",
+   "last_seen": "2027-01-01T01:51:56+00:00",
    "active": true,
    "first_seen": "2026-12-01T23:42:55+00:00",
    "price_history": [
@@ -14347,7 +14359,7 @@
    ],
    "bonus": [],
    "hood_confident": true,
-   "last_seen": "2026-12-31T20:53:07+00:00",
+   "last_seen": "2027-01-01T01:51:56+00:00",
    "active": true,
    "first_seen": "2026-12-01T23:42:55+00:00",
    "price_history": [
@@ -14398,7 +14410,7 @@
    ],
    "bonus": [],
    "hood_confident": true,
-   "last_seen": "2026-12-31T20:53:07+00:00",
+   "last_seen": "2027-01-01T01:51:56+00:00",
    "active": true,
    "first_seen": "2026-12-01T23:42:55+00:00",
    "price_history": [
@@ -14441,7 +14453,7 @@
    ],
    "bonus": [],
    "hood_confident": true,
-   "last_seen": "2026-12-31T20:53:07+00:00",
+   "last_seen": "2027-01-01T01:51:56+00:00",
    "active": true,
    "first_seen": "2026-12-01T23:42:55+00:00",
    "price_history": [
@@ -14503,7 +14515,7 @@
    "baths": null,
    "sqft": 522,
    "address": "Market St., San Francisco, CA 94114",
-   "hood_text": "Haight/Panhandle",
+   "hood_text": "lower nob hill",
    "lat": 37.7587,
    "lon": -122.433,
    "photo": "https://images.craigslist.org/00Y0Y_gYXUIgfqjhK_0t20CI_600x450.jpg",
@@ -14522,7 +14534,7 @@
     "views"
    ],
    "hood_confident": true,
-   "last_seen": "2026-12-31T20:53:07+00:00",
+   "last_seen": "2027-01-01T01:51:56+00:00",
    "active": true,
    "first_seen": "2026-12-02T21:24:15+00:00",
    "price_history": [
@@ -14569,7 +14581,7 @@
     "views"
    ],
    "hood_confident": true,
-   "last_seen": "2026-12-31T20:53:07+00:00",
+   "last_seen": "2027-01-01T01:51:56+00:00",
    "active": true,
    "first_seen": "2026-12-02T21:24:15+00:00",
    "price_history": [
@@ -14729,7 +14741,7 @@
    "unknown": [],
    "bonus": [],
    "hood_confident": true,
-   "last_seen": "2026-12-31T20:53:07+00:00",
+   "last_seen": "2027-01-01T01:51:56+00:00",
    "active": true,
    "first_seen": "2026-12-02T21:24:15+00:00",
    "price_history": [
@@ -14774,7 +14786,7 @@
     "views"
    ],
    "hood_confident": true,
-   "last_seen": "2026-12-31T20:53:07+00:00",
+   "last_seen": "2027-01-01T01:51:56+00:00",
    "active": true,
    "first_seen": "2026-12-03T21:09:01+00:00",
    "price_history": [
@@ -14796,7 +14808,7 @@
    "baths": null,
    "sqft": 452,
    "address": "1234 Jones #1 Street, San Francisco, CA 94109",
-   "hood_text": "cole valley / ashbury hts",
+   "hood_text": "San Francisco",
    "lat": 37.7917,
    "lon": -122.4186,
    "photo": "https://images.craigslist.org/00k0k_8Ow6xjo0ziF_0x20m1_600x450.jpg",
@@ -14815,7 +14827,7 @@
     "garage"
    ],
    "hood_confident": true,
-   "last_seen": "2026-12-31T20:53:07+00:00",
+   "last_seen": "2027-01-01T01:51:56+00:00",
    "active": true,
    "first_seen": "2026-12-03T21:09:01+00:00",
    "price_history": [
@@ -14837,7 +14849,7 @@
    "baths": null,
    "sqft": 365,
    "address": "655 Powell #208, San Francisco, CA 94108",
-   "hood_text": "cole valley / ashbury hts",
+   "hood_text": "San Francisco",
    "lat": 37.7908,
    "lon": -122.4089,
    "photo": "https://images.craigslist.org/00707_g4pDAhv628i_0uY0kE_600x450.jpg",
@@ -14856,7 +14868,7 @@
     "rooftop"
    ],
    "hood_confident": true,
-   "last_seen": "2026-12-31T20:53:07+00:00",
+   "last_seen": "2027-01-01T01:51:56+00:00",
    "active": true,
    "first_seen": "2026-12-03T21:09:01+00:00",
    "price_history": [
@@ -14905,7 +14917,7 @@
     "rooftop"
    ],
    "hood_confident": true,
-   "last_seen": "2026-12-31T20:53:07+00:00",
+   "last_seen": "2027-01-01T01:51:56+00:00",
    "active": true,
    "first_seen": "2026-12-03T21:09:01+00:00",
    "price_history": [
@@ -14960,7 +14972,7 @@
    ],
    "bonus": [],
    "hood_confident": true,
-   "last_seen": "2026-12-31T20:53:07+00:00",
+   "last_seen": "2027-01-01T01:51:56+00:00",
    "active": true,
    "first_seen": "2026-12-03T21:09:01+00:00",
    "price_history": [
@@ -15081,7 +15093,7 @@
    "unknown": [],
    "bonus": [],
    "hood_confident": true,
-   "last_seen": "2026-12-31T20:53:07+00:00",
+   "last_seen": "2027-01-01T01:51:56+00:00",
    "active": true,
    "first_seen": "2026-12-03T21:09:01+00:00",
    "price_history": [
@@ -15402,7 +15414,7 @@
    "baths": null,
    "sqft": null,
    "address": "",
-   "hood_text": "alamo square / nopa",
+   "hood_text": "laurel hts / presidio",
    "lat": 37.7999,
    "lon": -122.4342,
    "photo": "",
@@ -15419,7 +15431,7 @@
    "unknown": [],
    "bonus": [],
    "hood_confident": true,
-   "last_seen": "2026-12-31T20:53:07+00:00",
+   "last_seen": "2027-01-01T01:51:56+00:00",
    "active": true,
    "first_seen": "2026-12-05T21:51:00+00:00",
    "price_history": [
@@ -15779,7 +15791,7 @@
     "garage"
    ],
    "hood_confident": true,
-   "last_seen": "2026-12-31T20:53:07+00:00",
+   "last_seen": "2027-01-01T01:51:56+00:00",
    "active": true,
    "first_seen": "2026-12-06T03:09:52+00:00",
    "price_history": [
@@ -16015,7 +16027,7 @@
     "views"
    ],
    "hood_confident": true,
-   "last_seen": "2026-12-31T20:53:07+00:00",
+   "last_seen": "2027-01-01T01:51:56+00:00",
    "active": true,
    "first_seen": "2026-12-07T14:07:54+00:00",
    "price_history": [
@@ -16035,6 +16047,101 @@
    ],
    "deal": true,
    "snippet": "View the virtual tour here: https://real.vision/535-taylor-st-201 \r\n\r\nTHE APARTMENT:\r\nNewly renovated with elegant finishes, this two bedroom apartment has both modern amenities and tons of natural light! The unit features tall ceilings, hardwood floors, generously sized bedrooms and closets, and in-unit laundry. The kitchen features all stainless steel appliances (including a dishwasher) with g.."
+  },
+  {
+   "id": "craigslist:8012572686",
+   "source": "Craigslist (apa)",
+   "url": "https://sfbay.craigslist.org/sfc/apa/d/san-francisco-beautiful-spacious-one/8012572686.html",
+   "title": "BEAUTIFUL SPACIOUS ONE BED APARTMENT WITH AMAZING AMENITIES!!!",
+   "price": 4132,
+   "beds": 1,
+   "baths": null,
+   "sqft": 657,
+   "address": "150 Van Ness Ave, San Francisco, CA 94102",
+   "hood_text": "hayes valley",
+   "lat": 37.7773,
+   "lon": -122.4189,
+   "photo": "https://images.craigslist.org/00X0X_5XigruO6Rr3_0jm0cU_600x450.jpg",
+   "available": "available now \n \n \n\n\n \n application fee details:",
+   "furnished": false,
+   "in_unit_wd": true,
+   "lease": "",
+   "amenities": [],
+   "geo_tried": "",
+   "status": "match",
+   "check": [],
+   "hood": "Hayes Valley",
+   "reasons": [],
+   "unknown": [],
+   "bonus": [
+    "balcony",
+    "deck",
+    "roof deck",
+    "views"
+   ],
+   "hood_confident": true,
+   "last_seen": "2027-01-01T01:51:56+00:00",
+   "active": true,
+   "first_seen": "2026-12-08T03:45:26+00:00",
+   "price_history": [
+    [
+     "2026-12-08T03:45:26+00:00",
+     4132
+    ]
+   ],
+   "also_on": [
+    "https://sfbay.craigslist.org/sfc/apa/d/san-francisco-one-bedroom-apartment/8016230322.html",
+    "https://sfbay.craigslist.org/sfc/apa/d/san-francisco-modern-1x1-apartment-with/8022468114.html"
+   ],
+   "deal": false,
+   "snippet": "Experience it All. \n CALL: show contact info \n x490 \n From $4,132 . 1 Bed 1 Bath . 657 Sq.Ft \n * Unit 0111 - Available Now\n\n\n 150 Van Ness \n Website: https://150vanness.com/ \n Address: 150 Van Ness Ave San Francisco, CA 94102 DESCRIPTION 150 Van Ness presents some of the finest apartments for rent in the Bay Area, available in studio, one-, two, and three-bedroom floor plans. The generous living a"
+  },
+  {
+   "id": "craigslist:8012565579",
+   "source": "Craigslist (apa)",
+   "url": "https://sfbay.craigslist.org/sfc/apa/d/san-francisco-come-view-this-modern-1x1/8012565579.html",
+   "title": "COME VIEW THIS MODERN 1X1 W/ ACCESS TO GREAT AMENITIES",
+   "price": 4539,
+   "beds": 1,
+   "baths": null,
+   "sqft": 641,
+   "address": "100 Van Ness Ave, San Francisco, CA 94102",
+   "hood_text": "hayes valley",
+   "lat": 37.7769,
+   "lon": -122.4193,
+   "photo": "https://images.craigslist.org/00X0X_5XigruO6Rr3_0jm0cU_600x450.jpg",
+   "available": "available now \n \n \n\n\n \n application fee details:",
+   "furnished": false,
+   "in_unit_wd": true,
+   "lease": "",
+   "amenities": [],
+   "geo_tried": "",
+   "status": "match",
+   "check": [],
+   "hood": "Hayes Valley",
+   "reasons": [],
+   "unknown": [],
+   "bonus": [
+    "balcony",
+    "rooftop",
+    "views"
+   ],
+   "hood_confident": true,
+   "last_seen": "2027-01-01T01:51:56+00:00",
+   "active": true,
+   "first_seen": "2026-12-08T03:45:26+00:00",
+   "price_history": [
+    [
+     "2026-12-08T03:45:26+00:00",
+     4539
+    ]
+   ],
+   "also_on": [
+    "https://sfbay.craigslist.org/sfc/apa/d/san-francisco-come-view-this-modern-1x1/8019562245.html",
+    "https://sfbay.craigslist.org/sfc/apa/d/san-francisco-spectacular-1x1-in/8022471729.html"
+   ],
+   "deal": false,
+   "snippet": "See It From Here!\n \n CALL: show contact info \n x754 \n From $4,516 . 1 Bed 1 Bath . 641 Sq.Ft \n * Unit 810 - Available Now\n * Unit 2310 - Available Now\n * Unit 2210 - Available Now\n\n\n 100 Van Ness \n Website: https://100vanness.com/ \n Address: 100 Van Ness Avenue San Francisco, CA 94102 DESCRIPTION Your friends will be amazed by the views from this one-bedroom, one-bathroom apartment. Located betwee"
   },
   {
    "id": "jwavro:3308169",
@@ -16068,7 +16175,7 @@
     "views"
    ],
    "hood_confident": true,
-   "last_seen": "2026-12-31T20:53:07+00:00",
+   "last_seen": "2027-01-01T01:51:56+00:00",
    "active": true,
    "first_seen": "2026-12-08T03:45:26+00:00",
    "price_history": [
@@ -16313,7 +16420,7 @@
     "views"
    ],
    "hood_confident": true,
-   "last_seen": "2026-12-31T20:53:07+00:00",
+   "last_seen": "2027-01-01T01:51:56+00:00",
    "active": true,
    "first_seen": "2026-12-08T15:24:22+00:00",
    "price_history": [
@@ -16376,7 +16483,7 @@
    "baths": null,
    "sqft": null,
    "address": "1472 filbert, San Francisco, CA 94109",
-   "hood_text": "financial district",
+   "hood_text": "marina / cow hollow",
    "lat": 37.7995,
    "lon": -122.4237,
    "photo": "https://images.craigslist.org/00t0t_ajm2FI3IQZl_0CI0lM_600x450.jpg",
@@ -16393,7 +16500,7 @@
    "unknown": [],
    "bonus": [],
    "hood_confident": true,
-   "last_seen": "2026-12-31T20:53:07+00:00",
+   "last_seen": "2027-01-01T01:51:56+00:00",
    "active": true,
    "first_seen": "2026-12-09T01:26:22+00:00",
    "price_history": [
@@ -16432,7 +16539,7 @@
    "unknown": [],
    "bonus": [],
    "hood_confident": true,
-   "last_seen": "2026-12-31T20:53:07+00:00",
+   "last_seen": "2027-01-01T01:51:56+00:00",
    "active": true,
    "first_seen": "2026-12-09T01:26:22+00:00",
    "price_history": [
@@ -16592,7 +16699,7 @@
    ],
    "bonus": [],
    "hood_confident": true,
-   "last_seen": "2026-12-31T20:53:07+00:00",
+   "last_seen": "2027-01-01T01:51:56+00:00",
    "active": true,
    "first_seen": "2026-12-09T13:33:50+00:00",
    "price_history": [
@@ -16904,7 +17011,7 @@
    "unknown": [],
    "bonus": [],
    "hood_confident": true,
-   "last_seen": "2026-12-31T20:53:07+00:00",
+   "last_seen": "2027-01-01T01:51:56+00:00",
    "active": true,
    "first_seen": "2026-12-10T04:59:27+00:00",
    "price_history": [
@@ -16926,7 +17033,7 @@
    "baths": null,
    "sqft": null,
    "address": "50 Joice, San Francisco, CA 94108",
-   "hood_text": "cole valley / ashbury hts",
+   "hood_text": "San Francisco",
    "lat": 37.7917,
    "lon": -122.4083,
    "photo": "https://images.craigslist.org/00w0w_gMezbvZgNAj_0uY0hq_600x450.jpg",
@@ -16943,7 +17050,7 @@
    "unknown": [],
    "bonus": [],
    "hood_confident": true,
-   "last_seen": "2026-12-31T20:53:07+00:00",
+   "last_seen": "2027-01-01T01:51:56+00:00",
    "active": true,
    "first_seen": "2026-12-10T04:59:27+00:00",
    "price_history": [
@@ -16965,7 +17072,7 @@
    "baths": null,
    "sqft": 551,
    "address": "600 Oak, San Francisco, CA 94117",
-   "hood_text": "Russian Hill",
+   "hood_text": "hayes valley",
    "lat": 37.7742,
    "lon": -122.4292,
    "photo": "https://images.craigslist.org/00W0W_7Bsb3peIdi1_0CI0lM_600x450.jpg",
@@ -16985,7 +17092,7 @@
     "parking"
    ],
    "hood_confident": true,
-   "last_seen": "2026-12-31T20:53:07+00:00",
+   "last_seen": "2027-01-01T01:51:56+00:00",
    "active": true,
    "first_seen": "2026-12-10T04:59:27+00:00",
    "price_history": [
@@ -17007,7 +17114,7 @@
    "baths": null,
    "sqft": 472,
    "address": "1656 leavenworth, San Francisco, CA 94109",
-   "hood_text": "cole valley / ashbury hts",
+   "hood_text": "San Francisco",
    "lat": 37.7963,
    "lon": -122.4168,
    "photo": "https://images.craigslist.org/00606_2LtmDZMhN0c_0CI0lM_600x450.jpg",
@@ -17024,7 +17131,7 @@
    "unknown": [],
    "bonus": [],
    "hood_confident": true,
-   "last_seen": "2026-12-31T20:53:07+00:00",
+   "last_seen": "2027-01-01T01:51:56+00:00",
    "active": true,
    "first_seen": "2026-12-10T04:59:27+00:00",
    "price_history": [
@@ -17046,7 +17153,7 @@
    "baths": null,
    "sqft": null,
    "address": "2600 van ness, San Francisco, CA 94109",
-   "hood_text": "financial district",
+   "hood_text": "marina / cow hollow",
    "lat": 37.8013,
    "lon": -122.4245,
    "photo": "https://images.craigslist.org/00303_k2bWF8jUyhv_0uY0hq_600x450.jpg",
@@ -17063,7 +17170,7 @@
    "unknown": [],
    "bonus": [],
    "hood_confident": true,
-   "last_seen": "2026-12-31T20:53:07+00:00",
+   "last_seen": "2027-01-01T01:51:56+00:00",
    "active": true,
    "first_seen": "2026-12-10T04:59:27+00:00",
    "price_history": [
@@ -17180,7 +17287,7 @@
    "unknown": [],
    "bonus": [],
    "hood_confident": true,
-   "last_seen": "2026-12-31T20:53:07+00:00",
+   "last_seen": "2027-01-01T01:51:56+00:00",
    "active": true,
    "first_seen": "2026-12-10T04:59:27+00:00",
    "price_history": [
@@ -17262,7 +17369,7 @@
    "unknown": [],
    "bonus": [],
    "hood_confident": true,
-   "last_seen": "2026-12-31T20:53:07+00:00",
+   "last_seen": "2027-01-01T01:51:56+00:00",
    "active": true,
    "first_seen": "2026-12-10T04:59:27+00:00",
    "price_history": [
@@ -17284,7 +17391,7 @@
    "baths": null,
    "sqft": 550,
    "address": "Elizabeth, San Francisco, CA 94114",
-   "hood_text": "Tenderloin",
+   "hood_text": "mission district",
    "lat": 37.7519,
    "lon": -122.4352,
    "photo": "https://images.craigslist.org/00D0D_aunmrYjuDxa_0CI0t2_600x450.jpg",
@@ -17305,7 +17412,7 @@
     "views"
    ],
    "hood_confident": true,
-   "last_seen": "2026-12-31T20:53:07+00:00",
+   "last_seen": "2027-01-01T01:51:56+00:00",
    "active": true,
    "first_seen": "2026-12-10T20:45:27+00:00",
    "price_history": [
@@ -17461,7 +17568,7 @@
    "unknown": [],
    "bonus": [],
    "hood_confident": true,
-   "last_seen": "2026-12-31T20:53:07+00:00",
+   "last_seen": "2027-01-01T01:51:56+00:00",
    "active": true,
    "first_seen": "2026-12-10T20:45:27+00:00",
    "price_history": [
@@ -17502,7 +17609,7 @@
     "parking"
    ],
    "hood_confident": true,
-   "last_seen": "2026-12-31T20:53:07+00:00",
+   "last_seen": "2027-01-01T01:51:56+00:00",
    "active": true,
    "first_seen": "2026-12-11T10:51:45+00:00",
    "price_history": [
@@ -17548,7 +17655,7 @@
    "unknown": [],
    "bonus": [],
    "hood_confident": true,
-   "last_seen": "2026-12-31T20:53:07+00:00",
+   "last_seen": "2027-01-01T01:51:56+00:00",
    "active": true,
    "first_seen": "2026-12-11T10:51:45+00:00",
    "price_history": [
@@ -17606,7 +17713,7 @@
     "parking"
    ],
    "hood_confident": true,
-   "last_seen": "2026-12-31T20:53:07+00:00",
+   "last_seen": "2027-01-01T01:51:56+00:00",
    "active": true,
    "first_seen": "2026-12-11T10:51:45+00:00",
    "price_history": [
@@ -17661,7 +17768,7 @@
     "rooftop"
    ],
    "hood_confident": true,
-   "last_seen": "2026-12-31T20:53:07+00:00",
+   "last_seen": "2027-01-01T01:51:56+00:00",
    "active": true,
    "first_seen": "2026-12-11T10:51:45+00:00",
    "price_history": [
@@ -17787,7 +17894,7 @@
     "views"
    ],
    "hood_confident": true,
-   "last_seen": "2026-12-31T20:53:07+00:00",
+   "last_seen": "2027-01-01T01:51:56+00:00",
    "active": true,
    "first_seen": "2026-12-12T07:01:41+00:00",
    "price_history": [
@@ -17828,7 +17935,7 @@
     "parking"
    ],
    "hood_confident": true,
-   "last_seen": "2026-12-31T20:53:07+00:00",
+   "last_seen": "2027-01-01T01:51:56+00:00",
    "active": true,
    "first_seen": "2026-12-12T07:01:41+00:00",
    "price_history": [
@@ -18428,7 +18535,7 @@
    "baths": null,
    "sqft": 750,
    "address": "Sanchez, San Francisco, CA 94114",
-   "hood_text": "Haight/Panhandle",
+   "hood_text": "lower nob hill",
    "lat": 37.7676,
    "lon": -122.4312,
    "photo": "https://images.craigslist.org/01111_lgkstVA6vUd_0CI0hT_600x450.jpg",
@@ -18447,7 +18554,7 @@
     "garden"
    ],
    "hood_confident": true,
-   "last_seen": "2026-12-31T20:53:07+00:00",
+   "last_seen": "2027-01-01T01:51:56+00:00",
    "active": true,
    "first_seen": "2026-12-14T04:58:34+00:00",
    "price_history": [
@@ -18488,7 +18595,7 @@
     "parking"
    ],
    "hood_confident": true,
-   "last_seen": "2026-12-31T20:53:07+00:00",
+   "last_seen": "2027-01-01T01:51:56+00:00",
    "active": true,
    "first_seen": "2026-12-14T04:58:34+00:00",
    "price_history": [
@@ -18748,7 +18855,7 @@
    "baths": null,
    "sqft": 900,
    "address": "31 29th Street, San Francisco, CA 94110",
-   "hood_text": "NOPA",
+   "hood_text": "cole valley / ashbury hts",
    "lat": 37.744,
    "lon": -122.4216,
    "photo": "https://images.craigslist.org/00C0C_hKTN3p4klCj_0nm0hw_600x450.jpg",
@@ -18769,7 +18876,7 @@
     "rooftop"
    ],
    "hood_confident": true,
-   "last_seen": "2026-12-31T20:53:07+00:00",
+   "last_seen": "2027-01-01T01:51:56+00:00",
    "active": true,
    "first_seen": "2026-12-14T22:20:26+00:00",
    "price_history": [
@@ -18813,7 +18920,7 @@
     "garage"
    ],
    "hood_confident": true,
-   "last_seen": "2026-12-31T20:53:07+00:00",
+   "last_seen": "2027-01-01T01:51:56+00:00",
    "active": true,
    "first_seen": "2026-12-14T22:20:26+00:00",
    "price_history": [
@@ -18855,7 +18962,7 @@
     "parking"
    ],
    "hood_confident": true,
-   "last_seen": "2026-12-31T20:53:07+00:00",
+   "last_seen": "2027-01-01T01:51:56+00:00",
    "active": true,
    "first_seen": "2026-12-14T22:20:26+00:00",
    "price_history": [
@@ -18896,7 +19003,7 @@
     "balcony"
    ],
    "hood_confident": true,
-   "last_seen": "2026-12-31T20:53:07+00:00",
+   "last_seen": "2027-01-01T01:51:56+00:00",
    "active": true,
    "first_seen": "2026-12-14T22:20:26+00:00",
    "price_history": [
@@ -19065,7 +19172,7 @@
     "parking"
    ],
    "hood_confident": true,
-   "last_seen": "2026-12-31T20:53:07+00:00",
+   "last_seen": "2027-01-01T01:51:56+00:00",
    "active": true,
    "first_seen": "2026-12-15T16:12:20+00:00",
    "price_history": [
@@ -19108,7 +19215,7 @@
    ],
    "bonus": [],
    "hood_confident": true,
-   "last_seen": "2026-12-31T20:53:07+00:00",
+   "last_seen": "2027-01-01T01:51:56+00:00",
    "active": true,
    "first_seen": "2026-12-15T16:12:20+00:00",
    "price_history": [
@@ -19156,7 +19263,7 @@
    ],
    "bonus": [],
    "hood_confident": true,
-   "last_seen": "2026-12-31T20:53:07+00:00",
+   "last_seen": "2027-01-01T01:51:56+00:00",
    "active": true,
    "first_seen": "2026-12-15T16:12:20+00:00",
    "price_history": [
@@ -19199,7 +19306,7 @@
    ],
    "bonus": [],
    "hood_confident": true,
-   "last_seen": "2026-12-31T20:53:07+00:00",
+   "last_seen": "2027-01-01T01:51:56+00:00",
    "active": true,
    "first_seen": "2026-12-15T16:12:20+00:00",
    "price_history": [
@@ -19238,7 +19345,7 @@
    "unknown": [],
    "bonus": [],
    "hood_confident": true,
-   "last_seen": "2026-12-29T22:09:11+00:00",
+   "last_seen": "2027-01-01T01:51:56+00:00",
    "active": true,
    "first_seen": "2026-12-15T16:12:20+00:00",
    "price_history": [
@@ -19260,7 +19367,7 @@
    "baths": null,
    "sqft": 376,
    "address": "1036 Polk Street #408A, San Francisco, CA 94109",
-   "hood_text": "laurel hts / presidio",
+   "hood_text": "financial district",
    "lat": 37.7864,
    "lon": -122.4198,
    "photo": "https://images.craigslist.org/00o0o_9GJ1XlZSFH4_0pO0hd_600x450.jpg",
@@ -19277,7 +19384,7 @@
    "unknown": [],
    "bonus": [],
    "hood_confident": true,
-   "last_seen": "2026-12-31T20:53:07+00:00",
+   "last_seen": "2027-01-01T01:51:56+00:00",
    "active": true,
    "first_seen": "2026-12-16T07:45:34+00:00",
    "price_history": [
@@ -19345,7 +19452,7 @@
    "baths": null,
    "sqft": 675,
    "address": "1238 Sutter St, San Francisco, CA 94109",
-   "hood_text": "cole valley / ashbury hts",
+   "hood_text": "San Francisco",
    "lat": 37.7877,
    "lon": -122.4208,
    "photo": "https://images.craigslist.org/00H0H_khbOGH0n3oE_0hg0ob_600x450.jpg",
@@ -19365,7 +19472,7 @@
     "views"
    ],
    "hood_confident": true,
-   "last_seen": "2026-12-31T20:53:07+00:00",
+   "last_seen": "2027-01-01T01:51:56+00:00",
    "active": true,
    "first_seen": "2026-12-16T07:45:34+00:00",
    "price_history": [
@@ -19429,7 +19536,7 @@
    "baths": null,
    "sqft": 573,
    "address": "605 Jones St, San Francisco, CA 94102",
-   "hood_text": "laurel hts / presidio",
+   "hood_text": "financial district",
    "lat": 37.7868,
    "lon": -122.4132,
    "photo": "https://images.craigslist.org/00H0H_4OK3DXocTil_0nm0hw_600x450.jpg",
@@ -19446,7 +19553,7 @@
    "unknown": [],
    "bonus": [],
    "hood_confident": true,
-   "last_seen": "2026-12-31T20:53:07+00:00",
+   "last_seen": "2027-01-01T01:51:56+00:00",
    "active": true,
    "first_seen": "2026-12-16T07:45:34+00:00",
    "price_history": [
@@ -19468,7 +19575,7 @@
    "baths": null,
    "sqft": 740,
    "address": "King Street, San Francisco, CA 94107",
-   "hood_text": "potrero hill",
+   "hood_text": "SOMA / south beach",
    "lat": 37.7781,
    "lon": -122.3918,
    "photo": "",
@@ -19489,7 +19596,7 @@
     "rooftop"
    ],
    "hood_confident": true,
-   "last_seen": "2026-12-31T20:53:07+00:00",
+   "last_seen": "2027-01-01T01:51:56+00:00",
    "active": true,
    "first_seen": "2026-12-16T07:45:34+00:00",
    "price_history": [
@@ -19528,7 +19635,7 @@
    "unknown": [],
    "bonus": [],
    "hood_confident": true,
-   "last_seen": "2026-12-31T20:53:07+00:00",
+   "last_seen": "2027-01-01T01:51:56+00:00",
    "active": true,
    "first_seen": "2026-12-16T07:45:34+00:00",
    "price_history": [
@@ -19903,7 +20010,7 @@
    ],
    "bonus": [],
    "hood_confident": true,
-   "last_seen": "2026-12-31T20:53:07+00:00",
+   "last_seen": "2027-01-01T01:51:56+00:00",
    "active": true,
    "first_seen": "2026-12-17T09:37:50+00:00",
    "price_history": [
@@ -20493,7 +20600,7 @@
    "baths": null,
    "sqft": 690,
    "address": "1060 Bush Street, San Francisco, CA 94109",
-   "hood_text": "San Francisco",
+   "hood_text": "russian hill",
    "lat": 37.7895,
    "lon": -122.4147,
    "photo": "https://images.craigslist.org/00m0m_2sUmIDZbDxQ_0CI0pV_600x450.jpg",
@@ -20514,7 +20621,7 @@
     "views"
    ],
    "hood_confident": true,
-   "last_seen": "2026-12-31T20:53:07+00:00",
+   "last_seen": "2027-01-01T01:51:56+00:00",
    "active": true,
    "first_seen": "2026-12-18T02:07:46+00:00",
    "price_history": [
@@ -20555,7 +20662,7 @@
     "parking"
    ],
    "hood_confident": true,
-   "last_seen": "2026-12-31T20:53:07+00:00",
+   "last_seen": "2027-01-01T01:51:56+00:00",
    "active": true,
    "first_seen": "2026-12-18T08:42:31+00:00",
    "price_history": [
@@ -20916,7 +21023,7 @@
    "unknown": [],
    "bonus": [],
    "hood_confident": true,
-   "last_seen": "2026-12-31T20:53:07+00:00",
+   "last_seen": "2027-01-01T01:51:56+00:00",
    "active": true,
    "first_seen": "2026-12-18T18:47:33+00:00",
    "price_history": [
@@ -21037,7 +21144,7 @@
     "views"
    ],
    "hood_confident": true,
-   "last_seen": "2026-12-31T20:53:07+00:00",
+   "last_seen": "2027-01-01T01:51:56+00:00",
    "active": true,
    "first_seen": "2026-12-19T07:46:07+00:00",
    "price_history": [
@@ -21698,7 +21805,7 @@
     "rooftop"
    ],
    "hood_confident": true,
-   "last_seen": "2026-12-31T20:53:07+00:00",
+   "last_seen": "2027-01-01T01:51:56+00:00",
    "active": true,
    "first_seen": "2026-12-21T01:10:05+00:00",
    "price_history": [
@@ -22060,7 +22167,7 @@
     "views"
    ],
    "hood_confident": true,
-   "last_seen": "2026-12-31T20:53:07+00:00",
+   "last_seen": "2027-01-01T01:51:56+00:00",
    "active": true,
    "first_seen": "2026-12-22T03:16:05+00:00",
    "price_history": [
@@ -22245,7 +22352,7 @@
      3495
     ]
    ],
-   "deal": false,
+   "deal": true,
    "snippet": "Discover convenient city living at 698 Bush St #500, a 1-bedroom, 1-bathroom apartment in San Francisco's desirable Nob Hill neighborhood."
   },
   {
@@ -22258,7 +22365,7 @@
    "baths": null,
    "sqft": 570,
    "address": "601 O'Farrell St., San Francisco, CA 94109",
-   "hood_text": "hayes valley",
+   "hood_text": "noe valley",
    "lat": 37.7917,
    "lon": -122.4186,
    "photo": "https://images.craigslist.org/00m0m_4CyfIajFqLb_0uY0hq_600x450.jpg",
@@ -22278,7 +22385,7 @@
     "views"
    ],
    "hood_confident": true,
-   "last_seen": "2026-12-31T20:53:07+00:00",
+   "last_seen": "2027-01-01T01:51:56+00:00",
    "active": true,
    "first_seen": "2026-12-22T20:22:01+00:00",
    "price_history": [
@@ -22303,7 +22410,7 @@
    "baths": null,
    "sqft": 698,
    "address": "845 California St., San Francisco, CA 94109",
-   "hood_text": "cole valley / ashbury hts",
+   "hood_text": "San Francisco",
    "lat": 37.7927,
    "lon": -122.4185,
    "photo": "https://images.craigslist.org/00p0p_deIRRUxf2jC_0uY0hq_600x450.jpg",
@@ -22324,7 +22431,7 @@
     "views"
    ],
    "hood_confident": true,
-   "last_seen": "2026-12-31T20:53:07+00:00",
+   "last_seen": "2027-01-01T01:51:56+00:00",
    "active": true,
    "first_seen": "2026-12-22T20:22:01+00:00",
    "price_history": [
@@ -22456,7 +22563,7 @@
    ],
    "bonus": [],
    "hood_confident": false,
-   "last_seen": "2026-12-31T20:53:07+00:00",
+   "last_seen": "2027-01-01T01:51:56+00:00",
    "active": true,
    "first_seen": "2026-12-23T00:42:33+00:00",
    "price_history": [
@@ -22499,7 +22606,7 @@
    ],
    "bonus": [],
    "hood_confident": true,
-   "last_seen": "2026-12-31T20:53:07+00:00",
+   "last_seen": "2027-01-01T01:51:56+00:00",
    "active": true,
    "first_seen": "2026-12-23T00:42:33+00:00",
    "price_history": [
@@ -22641,7 +22748,7 @@
    "baths": null,
    "sqft": 503,
    "address": "1840 Clay St., San Francisco, CA 94109",
-   "hood_text": "noe valley",
+   "hood_text": "Haight/Panhandle",
    "lat": 37.7921,
    "lon": -122.4234,
    "photo": "https://images.craigslist.org/00P0P_8N8xIJxH80U_0CI0lM_600x450.jpg",
@@ -22661,7 +22768,7 @@
     "views"
    ],
    "hood_confident": true,
-   "last_seen": "2026-12-31T20:53:07+00:00",
+   "last_seen": "2027-01-01T01:51:56+00:00",
    "active": true,
    "first_seen": "2026-12-23T07:07:42+00:00",
    "price_history": [
@@ -22748,7 +22855,7 @@
     "parking"
    ],
    "hood_confident": true,
-   "last_seen": "2026-12-31T20:53:07+00:00",
+   "last_seen": "2027-01-01T01:51:56+00:00",
    "active": true,
    "first_seen": "2026-12-23T07:07:42+00:00",
    "price_history": [
@@ -22793,7 +22900,7 @@
     "parking"
    ],
    "hood_confident": true,
-   "last_seen": "2026-12-31T20:53:07+00:00",
+   "last_seen": "2027-01-01T01:51:56+00:00",
    "active": true,
    "first_seen": "2026-12-24T01:21:54+00:00",
    "price_history": [
@@ -22834,7 +22941,7 @@
     "parking"
    ],
    "hood_confident": true,
-   "last_seen": "2026-12-31T20:53:07+00:00",
+   "last_seen": "2027-01-01T01:51:56+00:00",
    "active": true,
    "first_seen": "2026-12-24T01:21:54+00:00",
    "price_history": [
@@ -22846,7 +22953,8 @@
    "also_on": [
     "https://www.zumper.com/apartment-buildings/p1362118/409-laguna-hayes-valley-san-francisco-ca",
     "https://sfbay.craigslist.org/sfc/apa/d/san-francisco-easy-commute-anywhere/8021553606.html",
-    "https://sfbay.craigslist.org/sfc/apa/d/san-francisco-hayes-valley-409/8022981969.html"
+    "https://sfbay.craigslist.org/sfc/apa/d/san-francisco-hayes-valley-409/8022981969.html",
+    "https://sfbay.craigslist.org/sfc/apa/d/san-francisco-hayes-valley-409/8024044122.html"
    ],
    "deal": true,
    "snippet": "This trophy apartment shows off unique San Francisco qualities in every detail. With its bright bay window facade and minty green coating, this beautiful building stands tall in Hayes Valley. Interiors feature stainless steel kitchen appliances and in-unit laundry.\n409 Laguna #2B – RentSFNow \n Apartments San Francisco | Oakland | Los Angeles | Pet-Friendly Apartments | Neighborhoods | Buildings | "
@@ -22923,7 +23031,7 @@
     "views"
    ],
    "hood_confident": true,
-   "last_seen": "2026-12-31T20:53:07+00:00",
+   "last_seen": "2027-01-01T01:51:56+00:00",
    "active": true,
    "first_seen": "2026-12-24T07:49:32+00:00",
    "price_history": [
@@ -22989,7 +23097,7 @@
    "baths": null,
    "sqft": 880,
    "address": "",
-   "hood_text": "ingleside / SFSU / CCSF",
+   "hood_text": "lower pac hts",
    "lat": 37.7712,
    "lon": -122.4413,
    "photo": "https://images.craigslist.org/00p0p_7oXxCfPHq4S_0kE0dK_600x450.jpg",
@@ -23010,7 +23118,7 @@
     "views"
    ],
    "hood_confident": true,
-   "last_seen": "2026-12-31T20:53:07+00:00",
+   "last_seen": "2027-01-01T01:51:56+00:00",
    "active": true,
    "first_seen": "2026-12-24T19:55:02+00:00",
    "price_history": [
@@ -23175,7 +23283,7 @@
    "unknown": [],
    "bonus": [],
    "hood_confident": true,
-   "last_seen": "2026-12-31T20:53:07+00:00",
+   "last_seen": "2027-01-01T01:51:56+00:00",
    "active": true,
    "first_seen": "2026-12-24T19:55:02+00:00",
    "price_history": [
@@ -23592,7 +23700,7 @@
     "rooftop"
    ],
    "hood_confident": true,
-   "last_seen": "2026-12-31T20:53:07+00:00",
+   "last_seen": "2027-01-01T01:51:56+00:00",
    "active": true,
    "first_seen": "2026-12-26T18:46:32+00:00",
    "price_history": [
@@ -23634,7 +23742,7 @@
     "parking"
    ],
    "hood_confident": true,
-   "last_seen": "2026-12-31T20:53:07+00:00",
+   "last_seen": "2027-01-01T01:51:56+00:00",
    "active": true,
    "first_seen": "2026-12-26T18:46:32+00:00",
    "price_history": [
@@ -23676,7 +23784,7 @@
     "parking"
    ],
    "hood_confident": true,
-   "last_seen": "2026-12-31T20:53:07+00:00",
+   "last_seen": "2027-01-01T01:51:56+00:00",
    "active": true,
    "first_seen": "2026-12-26T18:46:32+00:00",
    "price_history": [
@@ -23759,7 +23867,7 @@
    "unknown": [],
    "bonus": [],
    "hood_confident": true,
-   "last_seen": "2026-12-31T20:53:07+00:00",
+   "last_seen": "2027-01-01T01:51:56+00:00",
    "active": true,
    "first_seen": "2026-12-26T18:46:32+00:00",
    "price_history": [
@@ -23896,7 +24004,7 @@
     "parking"
    ],
    "hood_confident": true,
-   "last_seen": "2026-12-31T20:53:07+00:00",
+   "last_seen": "2027-01-01T01:51:56+00:00",
    "active": true,
    "first_seen": "2026-12-27T09:22:18+00:00",
    "price_history": [
@@ -23981,7 +24089,7 @@
     "patio"
    ],
    "hood_confident": true,
-   "last_seen": "2026-12-31T20:53:07+00:00",
+   "last_seen": "2027-01-01T01:51:56+00:00",
    "active": true,
    "first_seen": "2026-12-27T18:48:48+00:00",
    "price_history": [
@@ -23992,6 +24100,52 @@
    ],
    "deal": true,
    "snippet": "\nFeatures: Dishwasher | In-Unit Laundry | Outdoor Space | Walk-in Closet"
+  },
+  {
+   "id": "craigslist:8022062061",
+   "source": "Craigslist (apa)",
+   "url": "https://sfbay.craigslist.org/sfc/apa/d/san-francisco-available-jr-bed-bath-zen/8022062061.html",
+   "title": "Available 1/9/27* Jr. 1 Bed-1 Bath *Zen Garden View",
+   "price": 3753,
+   "beds": 1,
+   "baths": null,
+   "sqft": 515,
+   "address": "101 Polk Street, San Francisco, CA 94102",
+   "hood_text": "hayes valley",
+   "lat": 37.7775,
+   "lon": -122.418,
+   "photo": "https://images.craigslist.org/00a0a_fNBJrJjNa0c_0CI0pO_600x450.jpg",
+   "available": "available now \n \n \n\n\n \n application fee details:",
+   "furnished": false,
+   "in_unit_wd": true,
+   "lease": "13mo",
+   "amenities": [],
+   "geo_tried": "",
+   "status": "match",
+   "check": [],
+   "hood": "Hayes Valley",
+   "reasons": [],
+   "unknown": [],
+   "bonus": [
+    "balcony",
+    "deck",
+    "garage",
+    "garden",
+    "parking",
+    "views"
+   ],
+   "hood_confident": true,
+   "last_seen": "2027-01-01T01:51:56+00:00",
+   "active": true,
+   "first_seen": "2026-12-27T22:49:59+00:00",
+   "price_history": [
+    [
+     "2026-12-27T22:49:59+00:00",
+     3753
+    ]
+   ],
+   "deal": false,
+   "snippet": "Welcome to The Civic! \n* 1 bed / 1 bath / 515 Sq.Ft.\n* Available January 9, 2027\n* Base Rent for 12 or 13 month lease $3,753 The Civic \n Book Your Tour on The Civic Website: http://www.thecivicsf.com/ \n Address: 101 Polk St San Francisco, CA 94102\n Call Us Today! show contact info \n x284 ***Ask for Bousa or Tanya*** Property Description \n The Civic is offering a one-bedroom, one-bathroom home. Thi"
   },
   {
    "id": "craigslist:8022019260",
@@ -24069,7 +24223,7 @@
     "rooftop"
    ],
    "hood_confident": true,
-   "last_seen": "2026-12-31T20:53:07+00:00",
+   "last_seen": "2027-01-01T01:51:56+00:00",
    "active": true,
    "first_seen": "2026-12-27T22:49:59+00:00",
    "price_history": [
@@ -24112,7 +24266,7 @@
     "rooftop"
    ],
    "hood_confident": true,
-   "last_seen": "2026-12-31T20:53:07+00:00",
+   "last_seen": "2027-01-01T01:51:56+00:00",
    "active": true,
    "first_seen": "2026-12-27T22:49:59+00:00",
    "price_history": [
@@ -24134,7 +24288,7 @@
    "baths": null,
    "sqft": null,
    "address": "2942 Franklin St - 5, San Francisco, CA 94123",
-   "hood_text": "alamo square / nopa",
+   "hood_text": "laurel hts / presidio",
    "lat": 37.8015,
    "lon": -122.4263,
    "photo": "https://images.craigslist.org/00y0y_38le9BsGmPh_0hw0nm_600x450.jpg",
@@ -24153,7 +24307,7 @@
     "parking"
    ],
    "hood_confident": true,
-   "last_seen": "2026-12-31T20:53:07+00:00",
+   "last_seen": "2027-01-01T01:51:56+00:00",
    "active": true,
    "first_seen": "2026-12-27T22:49:59+00:00",
    "price_history": [
@@ -24235,7 +24389,7 @@
    "unknown": [],
    "bonus": [],
    "hood_confident": true,
-   "last_seen": "2026-12-31T20:53:07+00:00",
+   "last_seen": "2027-01-01T01:51:56+00:00",
    "active": true,
    "first_seen": "2026-12-28T02:46:21+00:00",
    "price_history": [
@@ -24505,49 +24659,6 @@
    "snippet": "Alchemy 200 Buchanan St, San Francisco, CA, 94102\n\nCall Now - show contact info \n x 45 \nOR Text 45 to show contact info \n for more information.\n\n More unit details at:\nhttps://greystar.leasehomenow.com/anr69z \n\nAttuned to every element. Aligned with each moment.\n\n1 bedroom | 1 bath | 650 square feet \n Total Monthly Leasing Price (TMLP) $4,969.50 (13-month lease) Features ✓ Gas Range ✓ Plenty of Ki"
   },
   {
-   "id": "craigslist:8022471729",
-   "source": "Craigslist (apa)",
-   "url": "https://sfbay.craigslist.org/sfc/apa/d/san-francisco-spectacular-1x1-in/8022471729.html",
-   "title": "SPECTACULAR 1X1 IN UPSCALE HIGH RISE BUILDING",
-   "price": 4642,
-   "beds": 1,
-   "baths": null,
-   "sqft": 628,
-   "address": "100 Van Ness Ave, San Francisco, CA 94102",
-   "hood_text": "Russian Hill",
-   "lat": 37.7764,
-   "lon": -122.4195,
-   "photo": "https://images.craigslist.org/00t0t_hmnfAliZoGa_0jm0cU_600x450.jpg",
-   "available": "available now \n \n \n\n\n \n application fee details:",
-   "furnished": false,
-   "in_unit_wd": true,
-   "lease": "",
-   "amenities": [],
-   "geo_tried": "",
-   "status": "match",
-   "check": [],
-   "hood": "Hayes Valley",
-   "reasons": [],
-   "unknown": [],
-   "bonus": [
-    "rooftop",
-    "terrace",
-    "views"
-   ],
-   "hood_confident": true,
-   "last_seen": "2026-12-31T20:53:07+00:00",
-   "active": true,
-   "first_seen": "2026-12-28T23:45:34+00:00",
-   "price_history": [
-    [
-     "2026-12-28T23:45:34+00:00",
-     4642
-    ]
-   ],
-   "deal": false,
-   "snippet": "See It From Here!\n \n CALL: show contact info \n x758 \n From $4,642 . 1 Bed 1 Bath . 628 Sq.Ft \n * Unit 1902 - Available Now\n\n\n 100 Van Ness \n Website: https://100vanness.com/ \n Address: 100 Van Ness Avenue San Francisco, CA 94102 DESCRIPTION This amazing top floor 1 bedroom has phenomenal views overlooking downtown and the bay! All of our apartments include in unit washer/dryer, gas range, and air "
-  },
-  {
    "id": "appfolio:cybus:bf4c5755-97e2-4f33-a7aa-39596fbf12da",
    "source": "AppFolio · cybus",
    "url": "https://cybus.appfolio.com/listings/detail/bf4c5755-97e2-4f33-a7aa-39596fbf12da",
@@ -24583,7 +24694,7 @@
     "parking"
    ],
    "hood_confident": true,
-   "last_seen": "2026-12-31T20:53:07+00:00",
+   "last_seen": "2027-01-01T01:51:56+00:00",
    "active": true,
    "first_seen": "2026-12-28T23:45:34+00:00",
    "price_history": [],
@@ -24621,7 +24732,7 @@
    ],
    "bonus": [],
    "hood_confident": true,
-   "last_seen": "2026-12-31T20:53:07+00:00",
+   "last_seen": "2027-01-01T01:51:56+00:00",
    "active": true,
    "first_seen": "2026-12-28T23:45:34+00:00",
    "price_history": [
@@ -24667,7 +24778,7 @@
    ],
    "bonus": [],
    "hood_confident": true,
-   "last_seen": "2026-12-31T20:53:07+00:00",
+   "last_seen": "2027-01-01T01:51:56+00:00",
    "active": true,
    "first_seen": "2026-12-28T23:45:34+00:00",
    "price_history": [
@@ -24883,7 +24994,7 @@
     "views"
    ],
    "hood_confident": true,
-   "last_seen": "2026-12-31T20:53:07+00:00",
+   "last_seen": "2027-01-01T01:51:56+00:00",
    "active": true,
    "first_seen": "2026-12-29T22:09:11+00:00",
    "price_history": [
@@ -24927,7 +25038,7 @@
     "parking"
    ],
    "hood_confident": true,
-   "last_seen": "2026-12-31T20:53:07+00:00",
+   "last_seen": "2027-01-01T01:51:56+00:00",
    "active": true,
    "first_seen": "2026-12-29T22:09:11+00:00",
    "price_history": [
@@ -24974,7 +25085,7 @@
     "parking"
    ],
    "hood_confident": true,
-   "last_seen": "2026-12-31T20:53:07+00:00",
+   "last_seen": "2027-01-01T01:51:56+00:00",
    "active": true,
    "first_seen": "2026-12-29T22:09:11+00:00",
    "price_history": [
@@ -25063,7 +25174,7 @@
    ],
    "bonus": [],
    "hood_confident": true,
-   "last_seen": "2026-12-31T20:53:07+00:00",
+   "last_seen": "2027-01-01T01:51:56+00:00",
    "active": true,
    "first_seen": "2026-12-29T22:09:11+00:00",
    "price_history": [
@@ -25102,7 +25213,7 @@
    "unknown": [],
    "bonus": [],
    "hood_confident": true,
-   "last_seen": "2026-12-31T20:53:07+00:00",
+   "last_seen": "2027-01-01T01:51:56+00:00",
    "active": true,
    "first_seen": "2026-12-29T22:09:11+00:00",
    "price_history": [
@@ -25143,7 +25254,7 @@
     "parking"
    ],
    "hood_confident": true,
-   "last_seen": "2026-12-31T20:53:07+00:00",
+   "last_seen": "2027-01-01T01:51:56+00:00",
    "active": true,
    "first_seen": "2026-12-30T02:57:57+00:00",
    "price_history": [
@@ -25227,7 +25338,7 @@
     "gym"
    ],
    "hood_confident": true,
-   "last_seen": "2026-12-31T20:53:07+00:00",
+   "last_seen": "2027-01-01T01:51:56+00:00",
    "active": true,
    "first_seen": "2026-12-30T10:33:42+00:00",
    "price_history": [
@@ -25272,7 +25383,7 @@
     "views"
    ],
    "hood_confident": true,
-   "last_seen": "2026-12-31T20:53:07+00:00",
+   "last_seen": "2027-01-01T01:51:56+00:00",
    "active": true,
    "first_seen": "2026-12-30T20:41:12+00:00",
    "price_history": [
@@ -25288,7 +25399,7 @@
    "id": "appfolio:eminvest:48def8a3-930d-47b7-88b6-4e2c7006639e",
    "source": "AppFolio · eminvest",
    "url": "https://eminvest.appfolio.com/listings/detail/48def8a3-930d-47b7-88b6-4e2c7006639e",
-   "title": "OPEN HOUSE: Wednesday (12/30) 4:30pm-5:00pm. Gorgeous Third floor 1BR/1BA in Great Nob Hill Location (1247A Jones Street)",
+   "title": "OPEN HOUSE: Saturday (1/2) 2:15pm-2:30pm + Sunday (1/3) 3:30pm-4:00pm. Gorgeous Third floor 1BR/1BA in Great Nob Hill Location (1247A Jones Street)",
    "price": 5000,
    "beds": 1,
    "baths": 1.0,
@@ -25315,7 +25426,7 @@
    ],
    "bonus": [],
    "hood_confident": true,
-   "last_seen": "2026-12-31T20:53:07+00:00",
+   "last_seen": "2027-01-01T01:51:56+00:00",
    "active": true,
    "first_seen": "2026-12-30T20:41:12+00:00",
    "price_history": [
@@ -25325,7 +25436,7 @@
     ]
    ],
    "deal": false,
-   "snippet": "3rd Floor 1BR/1BA\r\n* $5,000 /month annual lease\r\n* Formal dining room\r\n* Storage\r\n* Available: Now\r\n\r\nOPEN HOUSE: Wednesday (12/30) 4:30pm-5:00pm\r\nADDRESS: 1247A Jones Street\r\n\r\nThird floor 1BR/1BA apartment on the top of Nob Hill. Apartment is newly, fully remodeled. Floors are hardwood except in bath. Living room and formal dining room are side-by-side at the front of the apartment. Living ro..."
+   "snippet": "3rd Floor 1BR/1BA\r\n* $5,000/month annual lease\r\n* Total Estimated Monthly Cost: $5,000 + Tenant pays for all utilities\r\n* Formal dining room\r\n* Storage\r\n* Available: Now\r\n\r\nOPEN HOUSE: Saturday (1/2) 2:15pm-2:30pm + Sunday (1/3) 3:30pm-4:00pm\r\nADDRESS: 1247A Jones Street\r\n\r\nThird floor 1BR/1BA apartment on the top of Nob Hill. Apartment is newly, fully remodeled. Floors are hardwood except in b..."
   },
   {
    "id": "zumper:66105275",
@@ -25362,7 +25473,7 @@
     "rooftop"
    ],
    "hood_confident": true,
-   "last_seen": "2026-12-31T20:53:07+00:00",
+   "last_seen": "2027-01-01T01:51:56+00:00",
    "active": true,
    "first_seen": "2026-12-30T20:41:12+00:00",
    "price_history": [
@@ -25408,7 +25519,7 @@
     "parking"
    ],
    "hood_confident": true,
-   "last_seen": "2026-12-31T20:53:07+00:00",
+   "last_seen": "2027-01-01T01:51:56+00:00",
    "active": true,
    "first_seen": "2026-12-30T20:41:12+00:00",
    "price_history": [
@@ -25447,7 +25558,7 @@
    "unknown": [],
    "bonus": [],
    "hood_confident": true,
-   "last_seen": "2026-12-31T20:53:07+00:00",
+   "last_seen": "2027-01-01T01:51:56+00:00",
    "active": true,
    "first_seen": "2026-12-30T20:41:12+00:00",
    "price_history": [
@@ -25486,7 +25597,7 @@
    "unknown": [],
    "bonus": [],
    "hood_confident": true,
-   "last_seen": "2026-12-31T20:53:07+00:00",
+   "last_seen": "2027-01-01T01:51:56+00:00",
    "active": true,
    "first_seen": "2026-12-30T20:41:12+00:00",
    "price_history": [
@@ -25525,7 +25636,7 @@
    "unknown": [],
    "bonus": [],
    "hood_confident": true,
-   "last_seen": "2026-12-31T20:53:07+00:00",
+   "last_seen": "2027-01-01T01:51:56+00:00",
    "active": true,
    "first_seen": "2026-12-30T20:41:12+00:00",
    "price_history": [
@@ -25578,7 +25689,7 @@
     "terrace"
    ],
    "hood_confident": true,
-   "last_seen": "2026-12-31T20:53:07+00:00",
+   "last_seen": "2027-01-01T01:51:56+00:00",
    "active": true,
    "first_seen": "2026-12-31T09:17:08+00:00",
    "price_history": [
@@ -25621,7 +25732,7 @@
    ],
    "bonus": [],
    "hood_confident": true,
-   "last_seen": "2026-12-31T20:53:07+00:00",
+   "last_seen": "2027-01-01T01:51:56+00:00",
    "active": true,
    "first_seen": "2026-12-31T09:17:08+00:00",
    "price_history": [
@@ -25643,7 +25754,7 @@
    "baths": null,
    "sqft": 600,
    "address": "3146 Divisadero St, San Francisco, CA 94123",
-   "hood_text": "alamo square / nopa",
+   "hood_text": "laurel hts / presidio",
    "lat": 37.7985,
    "lon": -122.4425,
    "photo": "https://images.craigslist.org/00b0b_idUUVfCTSi8_0id0gZ_600x450.jpg",
@@ -25664,7 +25775,7 @@
     "views"
    ],
    "hood_confident": true,
-   "last_seen": "2026-12-31T20:53:07+00:00",
+   "last_seen": "2027-01-01T01:51:56+00:00",
    "active": true,
    "first_seen": "2026-12-31T20:53:07+00:00",
    "price_history": [
@@ -25744,11 +25855,10 @@
    "unknown": [],
    "bonus": [
     "deck",
-    "roof deck",
-    "views"
+    "roof deck"
    ],
    "hood_confident": true,
-   "last_seen": "2026-12-31T20:53:07+00:00",
+   "last_seen": "2027-01-01T01:51:56+00:00",
    "active": true,
    "first_seen": "2026-12-31T20:53:07+00:00",
    "price_history": [
@@ -25757,8 +25867,11 @@
      4120
     ]
    ],
+   "also_on": [
+    "https://www.zumper.com/apartment-buildings/p202834/sixth-street-soma-san-francisco-ca"
+   ],
    "deal": true,
-   "snippet": "Meet 363six: mid-rise apartment residences located in SoMa in San Francisco. The vibe is electric. The mood is invigorating. The address is incredible. Where everything you need is practically at your fingertips. At 363six, you’ll find sophisticated and modern styled interiors, thoughtful tech features, and inviting amenity spaces. Everything you’ve wanted. Extraordinary lifestyle included.\r\n\r\nVir"
+   "snippet": "Meet 363six: mid-rise apartment residences located in SoMa in San Francisco. The vibe is electric. The mood is invigorating. The address is incredible. Where everything you need is practically at your fingertips. At 363six, you’ll find sophisticated and modern styled interiors, thoughtful tech features, and inviting amenity spaces. Everything you’ve wanted. Extraordinary lifestyle included.\r\n\r\n..."
   },
   {
    "id": "zumper:56169741",
@@ -25791,7 +25904,7 @@
    ],
    "bonus": [],
    "hood_confident": true,
-   "last_seen": "2026-12-31T20:53:07+00:00",
+   "last_seen": "2027-01-01T01:51:56+00:00",
    "active": true,
    "first_seen": "2026-12-31T20:53:07+00:00",
    "price_history": [
@@ -25830,7 +25943,7 @@
    "unknown": [],
    "bonus": [],
    "hood_confident": true,
-   "last_seen": "2026-12-31T20:53:07+00:00",
+   "last_seen": "2027-01-01T01:51:56+00:00",
    "active": true,
    "first_seen": "2026-12-31T20:53:07+00:00",
    "price_history": [
@@ -25869,7 +25982,7 @@
    "unknown": [],
    "bonus": [],
    "hood_confident": true,
-   "last_seen": "2026-12-31T20:53:07+00:00",
+   "last_seen": "2027-01-01T01:51:56+00:00",
    "active": true,
    "first_seen": "2026-12-31T20:53:07+00:00",
    "price_history": [
@@ -25880,6 +25993,87 @@
    ],
    "deal": false,
    "snippet": ""
+  },
+  {
+   "id": "craigslist:8024001198",
+   "source": "Craigslist (apa)",
+   "url": "https://sfbay.craigslist.org/sfc/apa/d/san-francisco-sunny-furnished-junior-bd/8024001198.html",
+   "title": "Sunny, Furnished Junior 1-BD 1-BA at One Hawthorne",
+   "price": 4599,
+   "beds": 1,
+   "baths": null,
+   "sqft": 600,
+   "address": "",
+   "hood_text": "SOMA / south beach",
+   "lat": 37.7864,
+   "lon": -122.3892,
+   "photo": "https://images.craigslist.org/00X0X_5QDarlwazOA_0lS0t2_600x450.jpg",
+   "available": "available feb 1, 2027\n \n \n \n\n\n \n rent period: \n m",
+   "furnished": true,
+   "in_unit_wd": true,
+   "lease": "12mo",
+   "amenities": [],
+   "geo_tried": "",
+   "status": "match",
+   "check": [],
+   "hood": "East SoMa / Mission Bay",
+   "reasons": [],
+   "unknown": [],
+   "bonus": [
+    "terrace",
+    "views"
+   ],
+   "hood_confident": true,
+   "last_seen": "2027-01-01T01:51:56+00:00",
+   "active": true,
+   "first_seen": "2027-01-01T01:51:56+00:00",
+   "price_history": [
+    [
+     "2027-01-01T01:51:56+00:00",
+     4599
+    ]
+   ],
+   "deal": false,
+   "snippet": "Sunny, Fully Furnished Junior 1-BD / 1-BA at One Hawthorne — Prime SoMa Location\n\n\n\nAddress: 1 Hawthorne Street (at 3rd & Howard), SoMa, San Francisco\n\nAvailable: February 1, 2027\n\nRent:$4,599/month includes water & garbage utilities\n\nLease Terms: 1-year lease, renewable, No pets\n\n\n\nWelcome to your next home in the heart of San Francisco’s tech and AI hub! \n\n\n\nI’m Sherry, a Stanford alumna and the"
+  },
+  {
+   "id": "mail:Zillow:1532 harrison st #219:2",
+   "source": "Zillow alert",
+   "url": "https://click.mail.zillow.com/f/a/cnWlJFou1poayfYlAID6Cw~~/AAAAARA~/EsPoMseHoSVU0AlIGhnyZF-f-MUTCOI7IT-N3YczHDSkujcAcurPujrOUM4kRyNcPcd5lb0oMw5VxMpmmxtQJTxqwhk30m_0BgKi1rY59DTA35ggK01NII5qbq0M63dDOXIdo-y557doT5OUlkmyRw~~?target=https%3A%2F%2Fwww.zillow.com%2Fhomedetails%2F2077803070_zpid%2F%3Frtoken%3Df0829f72-813c-4796-955b-ba72e298d834%257EX1-ZU18vryzdt9h5vt_4234t%26utm_campaign%3Demo-instant_home_recs_email_rent%26utm_source%3Demail%26utm_term%3Durn%3Amsg%3A20261231223846fc3d8131d8398cb9%26utm_medium%3Demail%26utm_content%3Dforrentaddress-_rid-6bsiWx63qSSEkXpFgfXAXe_",
+   "title": "$4,693/mo \n \n 2 bd \n | \n 1 ba \n | \n 865 sqft \n | \n Pets \n\n\n 1532 Harrison St #219, San Francisco, CA",
+   "price": 4693,
+   "beds": 2,
+   "baths": null,
+   "sqft": null,
+   "address": "1532 Harrison St #219, San Francisco, CA",
+   "hood_text": "",
+   "lat": 37.77033200998,
+   "lon": -122.41288903441,
+   "photo": "",
+   "available": "",
+   "furnished": null,
+   "in_unit_wd": true,
+   "lease": "",
+   "amenities": [],
+   "geo_tried": "1532 Harrison St #219, San Francisco, CA",
+   "status": "match",
+   "check": [],
+   "hood": "West SoMa",
+   "reasons": [],
+   "unknown": [],
+   "bonus": [],
+   "hood_confident": true,
+   "last_seen": "2027-01-01T01:51:56+00:00",
+   "active": true,
+   "first_seen": "2027-01-01T01:51:56+00:00",
+   "price_history": [
+    [
+     "2027-01-01T01:51:56+00:00",
+     4693
+    ]
+   ],
+   "deal": true,
+   "snippet": "$4,693/mo \n \n 2 bd \n | \n 1 ba \n | \n 865 sqft \n | \n Pets \n\n\n 1532 Harrison St #219, San Francisco, CA\n(alert: New listing for rent in San Francisco for $4,693/mo)"
   }
  ],
  "health": {
@@ -25887,24 +26081,24 @@
    "zero_runs": 0,
    "error_runs": 0,
    "can_be_empty": false,
-   "last_count": 235,
-   "last_ok": "2026-12-31T20:53:07+00:00",
+   "last_count": 239,
+   "last_ok": "2027-01-01T01:51:56+00:00",
    "last_error": null
   },
   "Craigslist sublets": {
    "zero_runs": 0,
    "error_runs": 0,
    "can_be_empty": true,
-   "last_count": 22,
+   "last_count": 21,
    "last_error": null,
-   "last_ok": "2026-12-31T20:53:07+00:00"
+   "last_ok": "2027-01-01T01:51:56+00:00"
   },
   "Blueground": {
    "zero_runs": 0,
    "error_runs": 0,
    "can_be_empty": false,
    "last_count": 205,
-   "last_ok": "2026-12-31T20:53:07+00:00",
+   "last_ok": "2027-01-01T01:51:56+00:00",
    "last_error": null
   },
   "RentSFNow": {
@@ -25912,20 +26106,20 @@
    "error_runs": 0,
    "can_be_empty": true,
    "last_count": 37,
-   "last_ok": "2026-12-31T20:53:07+00:00",
+   "last_ok": "2027-01-01T01:51:56+00:00",
    "last_error": null
   },
   "AppFolio landlords": {
    "zero_runs": 0,
    "error_runs": 0,
    "can_be_empty": false,
-   "last_count": 201,
-   "last_ok": "2026-12-31T20:53:07+00:00",
+   "last_count": 199,
+   "last_ok": "2027-01-01T01:51:56+00:00",
    "last_error": null
   },
   "r/SFBayHousing": {
    "zero_runs": 0,
-   "error_runs": 121,
+   "error_runs": 122,
    "can_be_empty": true,
    "last_count": 0,
    "last_ok": "2026-11-17T08:25:34+00:00",
@@ -25935,24 +26129,24 @@
    "zero_runs": 0,
    "error_runs": 0,
    "can_be_empty": false,
-   "last_count": 219,
-   "last_ok": "2026-12-31T20:53:07+00:00",
+   "last_count": 230,
+   "last_ok": "2027-01-01T01:51:56+00:00",
    "last_error": null
   },
   "Alert emails": {
-   "zero_runs": 3,
+   "zero_runs": 0,
    "error_runs": 0,
    "can_be_empty": true,
-   "last_count": 0,
+   "last_count": 1,
    "last_error": null,
-   "last_ok": "2026-12-31T20:53:07+00:00"
+   "last_ok": "2027-01-01T01:51:56+00:00"
   },
   "Buildium landlords": {
    "zero_runs": 0,
    "error_runs": 0,
    "can_be_empty": true,
    "last_count": 8,
-   "last_ok": "2026-12-31T20:53:07+00:00",
+   "last_ok": "2027-01-01T01:51:56+00:00",
    "last_error": null
   },
   "J. Wavro": {
@@ -25960,7 +26154,7 @@
    "error_runs": 0,
    "can_be_empty": false,
    "last_count": 14,
-   "last_ok": "2026-12-31T20:53:07+00:00",
+   "last_ok": "2027-01-01T01:51:56+00:00",
    "last_error": null
   },
   "Rentals Inc.": {
@@ -25968,7 +26162,7 @@
    "error_runs": 0,
    "can_be_empty": false,
    "last_count": 32,
-   "last_ok": "2026-12-31T20:53:07+00:00",
+   "last_ok": "2027-01-01T01:51:56+00:00",
    "last_error": null
   },
   "Zillow (via Claude)": {
@@ -25976,7 +26170,7 @@
    "error_runs": 0,
    "can_be_empty": true,
    "last_count": 76,
-   "last_ok": "2026-12-31T20:53:07+00:00",
+   "last_ok": "2027-01-01T01:51:56+00:00",
    "last_error": null
   }
  },
